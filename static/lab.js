@@ -1,5 +1,5 @@
 // The creature lab: mix parts, draw your own, hatch it, and watch it evolve as you remember.
-import { html, lower, useRef } from './ui.js';
+import { html, lower, many, useRef } from './ui.js';
 import { CH, CW, POWER, paint, pic, uri } from './creatures.js';
 
 const COST = 15;
@@ -8,6 +8,7 @@ export const HELP = {
   frost: 'freezes the clock for 2 extra hours of daylight.', sand: 'turns back the hourglass for 2 extra hours of daylight.',
   storm: 'moves like lightning, so your next 2 looks take no time.', ember: 'lights the way, so your next 2 looks take no time.',
   leaf: 'swings ahead on vines, so your next flight takes 1 hour, not 3.', river: 'rides the current, so your next flight takes 1 hour, not 3.',
+  aurora: 'lights up the night sky, so your next 2 looks take no time.', stone: 'holds back the sunset for 2 extra hours of daylight.',
 };
 const INKS = [['Black', '#1B1F2A'], ['White', '#FFFFFF'], ['Red', '#D8372B'], ['Orange', '#F28C28'], ['Yellow', '#FFD43B'], ['Green', '#46A758'], ['Blue', '#2F7FD6'], ['Purple', '#7B4FB0'], ['Pink', '#F48FB8'], ['Brown', '#7A4F2A']];
 const PENCIL = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" shape-rendering="crispEdges">' + [[2, 8, '#1B1F2A'], [3, 7, '#F3D9B0'], [4, 6, '#FFB81C'], [5, 5, '#FFB81C'], [6, 4, '#FFB81C'], [7, 3, '#FFB81C'], [8, 2, '#D9798F']].map(([x, y, c]) => `<rect x="${x}" y="${y}" width="2" height="2" fill="${c}"/>`).join('') + '</svg>');
@@ -100,16 +101,16 @@ const Builder = ({ game, act, lab, setLab }) => {
       <button class="go" disabled=${poor || !lab.name.trim()} onClick=${hatch}>Hatch it (${COST} coins)</button><span>${(poor ? 'Finish an expedition to earn more coins.' : lab.name.trim() ? '' : 'Every creature needs a name.')}</span></div>`;
 };
 
-const FROM = { 1: 0, 2: 40 }; // where each stage's bar starts
-export const Growth = ({ c }) => c.next ? html`<span class="xp"><span class="bar" role="img" aria-label=${`${c.xp} of ${c.next} experience`}><span style=${`width:${Math.min(100, Math.max(4, (c.xp - FROM[c.stage]) / (c.next - FROM[c.stage]) * 100))}%`}></span></span><small>${c.xp >= c.next ? 'Ready! It evolves after its next expedition' : `${c.xp} of ${c.next} XP to stage ${c.stage + 1}`}</small></span>` : html`<span class="xp"><small>Fully evolved, ${c.xp} XP</small></span>`;
+const FROM = { 1: 0, 2: 40, 3: 120 }; // where each stage's bar starts
+export const Growth = ({ c }) => c.next ? html`<span class="xp"><span class="bar" role="img" aria-label=${`${c.xp} of ${c.next} experience`}><span style=${`width:${Math.min(100, Math.max(4, (c.xp - FROM[c.stage]) / (c.next - FROM[c.stage]) * 100))}%`}></span></span><small>${c.xp >= c.next ? 'Ready! It evolves after its next expedition' : `${c.xp} of ${c.next} XP to ${c.stage === 3 ? 'Legendary' : 'stage ' + (c.stage + 1)}`}</small></span>` : html`<span class="xp"><small>Legendary, ${c.xp} XP</small></span>`;
 
 const Hatched = ({ game, act, go, creature: c }) => {
   const partner = game.partner === c.id;
-  return html`<div class="card"><h2>Evolution</h2><div class="forms">${[1, 2, 3].map((n) => html`<div key=${n} class=${n === c.stage ? 'now' : ''}><img class=${'px' + (n > c.stage ? ' shadow' : '')} src=${pic({ ...c, stage: n })} alt="" /><b>${n > c.stage ? '???' : 'Stage ' + n}</b></div>`)}</div>
+  return html`<div class="card"><h2>Evolution</h2><div class="forms">${[1, 2, 3, 4].map((n) => html`<div key=${n} class=${n === c.stage ? 'now' : ''}><img class=${'px' + (n > c.stage ? ' shadow' : '')} src=${pic({ ...c, stage: n })} alt="" /><b>${n > c.stage ? '???' : n === 4 ? 'Legendary' : 'Stage ' + n}</b></div>`)}</div>
     <${Growth} c=${c} />
-    ${c.stage === 3 ? html`<p>${c.name} is fully evolved and knows all three abilities.</p>`
-      : html`<p>${partner ? `${c.name} is your partner, so it gains experience (XP) on every expedition you finish.` : `${c.name} gains experience (XP) when it is your partner on an expedition.`} When it has ${c.next} XP, it evolves and learns a new ability.</p>
-        <ul class="plain"><li><b>10 XP</b> for each expedition you finish together</li><li><b>5 XP</b> more for each clue you know without the field notes</li></ul>`}
+    ${c.stage === 4 ? html`<p>${c.name} is Legendary! It knows all three abilities, and can help you 4 times on every expedition.</p>`
+      : html`<p>${partner ? `${c.name} is your partner, so it gains experience (XP) on every expedition you finish.` : `${c.name} gains experience (XP) when it is your partner on an expedition.`} When it has ${c.next} XP, it ${c.stage === 3 ? 'becomes Legendary' : 'evolves and learns a new ability'}.</p>
+        <ul class="plain"><li><b>10 XP</b> for each expedition you finish together</li><li><b>20 XP</b> for a grand expedition, which is every fourth one</li><li><b>5 XP</b> more for each clue you know without the field notes</li><li>It can help you <b>${many(c.stage, 'time')}</b> on each expedition, and once more after it evolves</li></ul>`}
     <div class="row" style="margin-top:8px"><button class="alt" onClick=${() => go('zoo')}>Find it a home in the zoo</button>${partner ? html`<button class="go" onClick=${() => go('trip')}>Go on an expedition together</button>` : html`<button class="go" onClick=${() => act('partner', { creature: c.id })}>Make ${c.name} my partner</button>`}</div></div>`;
 };
 
@@ -128,7 +129,7 @@ export const Lab = (all) => {
   return html`<div class="split">
     ${game.creatures.length > 0 && html`<div class="shelf" role="group" aria-label="My creatures"><b>My creatures</b>${game.creatures.map((c) => html`<button key=${c.id} aria-pressed=${lab.current === c.id} onClick=${open(c.id)}><img class="px" src=${pic(c)} alt="" /><span>${c.name}${game.partner === c.id ? ' (partner)' : ''}<${Growth} c=${c} /></span></button>`)}<button class="more" onClick=${open(null)}>+ New creature</button></div>`}
     <div class="side"><h1>${E ? 'Drawing studio' : cur ? cur.name : 'Make a creature'}</h1>
-      <div class=${'stage ' + look.power}><img class="px" src=${pic(shown)} alt=${`${POWER[look.power].name} creature: ${SLOTS.map((s) => find(game, look[s]).short.toLowerCase() + ' ' + s).join(', ')}`} style=${`width:${[196, 212, 228][look.stage - 1]}px`} /></div>
+      <div class=${'stage ' + look.power}><img class="px" src=${pic(shown)} alt=${`${POWER[look.power].name} creature: ${SLOTS.map((s) => find(game, look[s]).short.toLowerCase() + ' ' + s).join(', ')}`} style=${`width:${[196, 212, 228, 236][look.stage - 1]}px`} /></div>
       <div class="card"><b>Abilities</b>${SLOTS.map((s, i) => { const a = find(game, look[s]), got = i < look.stage; return html`<div key=${s} class="move"><b class=${got ? '' : 'quiet'}>${got || !cur ? moveName(game, look, i) : 'Learned at stage ' + (i + 1)}${!got && !cur ? ` (stage ${i + 1})` : ''}</b>${a.real[i] && html`<br />Real ${lower(a.kind)}: ${a.real[i]}.`}</div>`; })}
         <div class="move"><b>On an expedition:</b> ${HELP[look.power]}</div></div>
       <button class="go" onClick=${() => go('trip')}>Go to the expedition</button></div>

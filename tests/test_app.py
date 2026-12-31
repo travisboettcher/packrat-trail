@@ -5,7 +5,7 @@ from conftest import play, trail
 from fastapi.testclient import TestClient
 
 from trail import srs
-from trail.content import ANIMALS, FACTS
+from trail.content import ANIMALS, FACTS, PLACES
 from trail.game import Game, NotNow
 from trail.main import create_app
 from trail.store import Store
@@ -102,7 +102,7 @@ def test_he_cannot_pin_a_clue_he_has_not_found(approved):
 
 
 def test_months_of_play_bring_every_fact_back_and_find_every_animal(approved, calendar):
-    for _ in range(150):
+    for _ in range(240):
         play(approved)
         calendar.skip(1)
     progress = approved.store.progress()
@@ -145,7 +145,7 @@ def test_the_partner_gains_experience_and_evolves(client, approved):
     hatch(client)
     hatch(client, name="Stay Home")
     first = play(approved)["expedition"]["won"]["grew"]
-    assert first == {"id": 1, "xp": 20, "knew": 2, "evolved": False}  # ten for the trip and five for each clue known
+    assert first == {"id": 1, "xp": 20, "base": 10, "knew": 2, "evolved": False}  # ten for the trip and five for each clue known
     second = play(approved)
     assert second["expedition"]["won"]["grew"]["evolved"] is True
     partner, other = second["creatures"]
@@ -153,8 +153,46 @@ def test_the_partner_gains_experience_and_evolves(client, approved):
     assert (other["stage"], other["xp"], other["next"]) == (1, 0, 40)
     for _ in range(4):
         view = play(approved)
-    assert (view["creatures"][0]["stage"], view["creatures"][0]["next"]) == (3, None)
+    assert (view["creatures"][0]["stage"], view["creatures"][0]["next"]) == (3, 300)
+    for _ in range(8):
+        view = play(approved)
+    assert (view["creatures"][0]["stage"], view["creatures"][0]["next"]) == (4, None)
     assert play(approved)["expedition"]["won"]["grew"]["evolved"] is False
+
+
+def test_a_grand_expedition_pays_more(client, approved):
+    hatch(client)
+    for _ in range(7):
+        won = play(approved)["expedition"]["won"]
+        assert won["find"] == 30 and won["grew"]["base"] == 10
+    won = play(approved)["expedition"]["won"]
+    assert won["find"] == 60 and won["coins"] == 60 + won["bonus"] and won["grew"]["base"] == 20
+
+
+def test_a_partner_helps_once_for_each_stage(client, approved):
+    hatch(client, power="frost")
+    start_trip(client)
+    with approved.store.change():
+        state = approved.store.game()
+        state["creatures"][0]["stage"] = 3
+        state["expedition"]["ability_used"] = True  # saved before there was a count
+        approved.store.save_game(state)
+    assert client.get("/api/game").json()["expedition"]["helps_left"] == 2
+    client.post("/api/expedition/ability")
+    assert client.post("/api/expedition/ability").json()["expedition"]["helps_left"] == 0
+    assert client.post("/api/expedition/ability").status_code == 409
+
+
+def test_the_passport_shows_only_what_was_used_rightly(approved):
+    assert approved.look_in()["places"] == {"seen": [], "of": len(PLACES)}
+    view = play(approved)
+    shown = [f for p in view["places"]["seen"] for f in p["facts"]]
+    assert len(view["places"]["seen"]) == 3 and sorted(shown) == sorted(f["fact"] for f in view["expedition"]["won"]["facts"])
+
+
+def test_animals_nobody_has_checked_stay_out_of_sight(approved):
+    approved.review("animal:kiwi", "out")
+    assert "kiwi" not in [a["id"] for a in approved.look_in()["animals"]]
 
 
 def test_clues_he_missed_or_looked_up_give_no_extra_experience(client, approved):

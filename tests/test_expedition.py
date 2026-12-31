@@ -2,7 +2,7 @@ import random
 from datetime import date
 
 from trail import expedition, srs
-from trail.content import ANIMALS, FACTS, STARTERS
+from trail.content import ANIMALS, FACTS, STARTERS, also_true
 
 DAY = date(2027, 1, 4)
 
@@ -28,8 +28,24 @@ def test_every_trail_can_be_followed():
             assert len(facts) == 2 and {FACTS[f]["place"] for f in facts} == {there["place"]}
             assert {here["place"], there["place"]} <= set(here["pins"]) and len(here["pins"]) == len(set(here["pins"])) == 7
             wrong = set(here["pins"]) - {here["place"], there["place"]}
-            assert not any(wrong & set(FACTS[f]["also"]) for f in facts), "a wrong place would also fit the clue"
+            assert not any(wrong & also_true(f) for f in facts), "a wrong place would also fit the clue"
         assert [look["trait"] for look in t["stops"][-1]["looks"]] == ["known"]
+
+
+def test_every_fourth_expedition_is_a_grand_one():
+    assert [n for n in range(20) if expedition.is_grand(n)] == [7, 11, 15, 19]
+    for seed in range(50):
+        t = build(seed, number=7)
+        assert len(t["stops"]) == 5 and t["grand"] and t["hours"] == 19
+        thief = [[look["trait"] for look in s["looks"] if look["kind"] == "thief"] for s in t["stops"]]
+        assert thief[0] and thief[-1] == ["known"] and sum(map(len, thief)) == 4
+
+
+def test_every_second_expedition_goes_somewhere_new():
+    due = srs.answer(srs.new(), "right", date(2027, 1, 1))
+    progress = {f: due for f in FACTS if FACTS[f]["place"] not in ("norway", "greece")}
+    for seed in range(20):
+        assert len({"norway", "greece"} & set(places(build(seed, progress=progress, number=5))[1:])) == 1
 
 
 def test_the_thief_is_someone_new_while_there_is_someone_new():

@@ -10,10 +10,16 @@ const Waiting = ({ ready }) => html`<div class="card middle"><h1>Your adventure 
   <p>A grown-up checks every fact before it goes into the game. Ask yours to open the <a href="/parent">grown-ups' page</a>.</p>
   <p>So far: ${Math.min(ready.places, ready.need_places)} of ${ready.need_places} places and ${Math.min(ready.animals, ready.need_animals)} of ${ready.need_animals} animals are ready.</p></div>`;
 
+const Passport = ({ places }) => html`<h2 style="margin-top:22px">My passport</h2>
+  <p>You have explored ${places.seen.length} of ${many(places.of, 'place')}. A fact is stamped here when you use it to find the way.</p>
+  <div class="grid">${places.seen.map((p) => html`<div key=${p.id} class="card stamp"><img class="px" src=${'scenes/' + p.id + '.svg'} alt=${'Pixel drawing of ' + p.art} /><b class="name">${p.name}</b> <span class="small">${p.facts.length} of ${many(p.of, 'fact')}</span>
+    ${p.facts.length > 0 && html`<ul class="plain">${p.facts.map((f) => html`<li>${f}</li>`)}</ul>`}</div>`)}</div>`;
+
 const Guide = ({ game }) => html`<div style="max-width:1240px;margin:0 auto"><h1>Field guide</h1>
-  <p>Finish expeditions to fill it. Every animal you find gives you a head, a body and a tail for the creature lab.</p>
+  <p>Finish expeditions to fill it. Every animal you find gives you a head, a body and a tail for the creature lab. You have found ${game.animals.filter((a) => a.found).length} of ${game.animals.length}.</p>
   <div class="grid">${game.animals.map((a) => html`<div key=${a.id} class="card who"><img class=${'px' + (a.found ? '' : ' shadow')} src=${animalPic(a.id)} alt="" />
-    <div>${a.found ? html`<b class="name">${a.kind}</b><br />${a.home && html`Home: ${a.home}.<br />Eats: ${a.food}.`}` : html`<b class="name">Not found yet</b><br />Go on more expeditions to meet this one.`}</div></div>`)}</div></div>`;
+    <div>${a.found ? html`<b class="name">${a.kind}</b><br />${a.home && html`Home: ${a.home}.<br />Eats: ${a.food}.`}` : html`<b class="name">Not found yet</b><br />Go on more expeditions to meet this one.`}</div></div>`)}</div>
+  <${Passport} places=${game.places} /></div>`;
 
 const App = () => {
   const [game, setGame] = useState(null);

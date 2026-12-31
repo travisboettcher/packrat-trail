@@ -7,7 +7,9 @@ place to place in the style of the Carmen Sandiego games. It is one small contai
   it, so a lucky guess doesn't count as knowing.
 - **Creature lab.** Every animal found gives a head, a body and a tail to mix, or the player draws their own in pixels. Powers come from
   explored places. The creature picked as partner gains experience on every expedition, with more for each clue known without help, and
-  evolves at 40 and 120 points.
+  evolves at 40, 120 and 300 points. It can help once per expedition for every stage it has reached.
+- **Grand expeditions.** From the eighth on, every fourth expedition is a longer trail that pays more.
+- **Passport.** The field guide keeps every place explored, with the facts used rightly there.
 - **Zoo.** Lay out habitats, paths and buildings on a map, set the ticket price and open the gates. Each finished expedition earns
   opening days.
 
@@ -59,14 +61,15 @@ the first try with a clue in an expedition counts. "Known" on the grown-ups' pag
 
 Facts, places and animals are `trail/facts.json`, `places.json` and `animals.json`. A fact needs a source link, a quote from it, the date
 it was checked and at least three clue wordings that don't name the place; `also` lists other places where the clue would be true, so the
-map never offers them as wrong answers. `recheck` is a date after which a fact that changes yearly shows up to be checked again. Each fact
+map never offers them as wrong answers. When a new place makes an older fact's clues true there too, list the fact under `fits` on the
+place, which leaves the fact as it was approved. `recheck` is a date after which a fact that changes yearly shows up to be checked again. Each fact
 also names the [Wisconsin social studies standard](https://dpi.wi.gov/social-studies/standards) it fits, if any.
 
 An approval belongs to the exact wording. **Editing an existing fact or animal sends it back to `/parent` and takes it out of every running
 game until it is approved again**, so prefer adding.
 
 A new place also needs a picture, `static/scenes/<id>.svg` (96 × 40 pixel art). A new animal needs a head, body and tail in
-`static/parts.js` and its colors in `static/creatures.js`.
+`static/parts.js` and its colors in `static/creatures.js`. An animal nobody has approved yet stays out of sight.
 
 ## Development
 

@@ -16,4 +16,4 @@ export const many = (n, one, more) => n + ' ' + (n === 1 ? one : more || one + '
 export const cap = (t) => t[0].toUpperCase() + t.slice(1);
 export const day = (iso) => new Date(iso + 'T12:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric' });
 // An animal's kind inside a sentence: "emperor penguin", but "Japanese macaque".
-export const lower = (kind) => kind.toLowerCase().replace(/american|atlantic|japanese|north(?= american)/g, cap);
+export const lower = (kind) => kind.toLowerCase().replace(/american|atlantic|japanese|african|bengal|bactrian|galápagos|komodo|north(?= american)/g, cap);
