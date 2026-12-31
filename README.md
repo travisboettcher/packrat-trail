@@ -89,3 +89,7 @@ To release, change `VERSION` on `main`, for example to `1.2.0`. CI tests it and 
 
 The map is made from [Natural Earth](https://www.naturalearthdata.com) data (public domain). The fonts are Andika and Lilita One (SIL Open
 Font License, in `static/fonts`). Facts quote their sources briefly and link to them.
+
+## License
+
+[MIT](LICENSE), except the fonts and libraries above, which keep their own licenses.
