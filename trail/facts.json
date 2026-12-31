@@ -1,0 +1,1122 @@
+[
+ {
+  "id": "egypt-nile",
+  "place": "egypt",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Egypt would be all desert without the Nile River.",
+  "short": "The Nile River keeps it from being all desert",
+  "clues": [
+   "They wanted to see the Nile River. Without it, that whole country would be desert.",
+   "They asked for a boat on the Nile, in a dry country where almost everyone needs that river.",
+   "They said one river, the Nile, turns the desert green in the country they are going to."
+  ],
+  "help": "The Nile is in the northeast corner of Africa. It runs north, through desert, to the Mediterranean Sea.",
+  "wrong": "Your clue was about the Nile River. It does not keep this country green.",
+  "source": {
+   "name": "National Geographic Kids, Egypt",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/egypt",
+   "quote": "\"Without the Nile River, all of Egypt would be desert.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "egypt-pyramids",
+  "place": "egypt",
+  "topic": "People and history",
+  "std": "History, which these standards cover in grades 3-5",
+  "fact": "The pyramids and the Great Sphinx at Giza are in Egypt, just outside Cairo.",
+  "short": "The pyramids and Great Sphinx at Giza",
+  "clues": [
+   "They had a drawing of the Great Sphinx and the pyramids at Giza. They wanted to see the real ones.",
+   "They are off to a city called Cairo, to see stone pyramids that people built in ancient times.",
+   "They kept talking about a giant stone lion with a human head, sitting beside the pyramids at Giza."
+  ],
+  "help": "Giza is just outside the city of Cairo, in the northeast corner of Africa.",
+  "wrong": "Your clue was about the pyramids at Giza. They are in a different country.",
+  "source": {
+   "name": "National Geographic Kids, Egypt",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/egypt",
+   "quote": "\"Ancient Egyptians built the Pyramids and the Great Sphinx at Giza, just outside of today's Cairo.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "egypt-fennec",
+  "place": "egypt",
+  "topic": "Animals and homes",
+  "std": "None. An extra he will enjoy",
+  "fact": "Fennec foxes live in the deserts of North Africa, where Egypt is.",
+  "short": "Fennec foxes live in North Africa",
+  "clues": [
+   "They want to meet a fennec fox at home, so they are flying to North Africa.",
+   "They asked which way to the Sahara, the desert in North Africa where fennec foxes live.",
+   "They packed for the hot sand of North Africa. That is where the smallest foxes of all dig their burrows."
+  ],
+  "help": "North Africa is the top part of Africa. The Sahara Desert covers most of it.",
+  "wrong": "Your clue was about North Africa, where fennec foxes live. This place is not in North Africa.",
+  "source": {
+   "name": "Smithsonian's National Zoo, Fennec fox",
+   "url": "https://www.nationalzoo.si.edu/animals/fennec-fox",
+   "quote": "\"Fennec foxes live in North Africa, throughout the Sahara Desert and east to Sinai and Arabia.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [],
+  "animal": "fennec"
+ },
+ {
+  "id": "brazil-coffee",
+  "place": "brazil",
+  "topic": "Farms, goods and trade",
+  "std": "Econ4.e: how regions specialize (suggested for grade 3)",
+  "fact": "Brazil grows more coffee than any other country.",
+  "short": "It grows the most coffee",
+  "clues": [
+   "They asked me which country grows the most coffee in the world, then ran for a plane there.",
+   "They want to visit the world's number one coffee farmers.",
+   "They bought coffee beans and said, \"I am going to the country that grows more of these than anyone.\""
+  ],
+  "help": "The top coffee country is in South America. It is expected to grow more than twice as much this year as Vietnam, the next biggest.",
+  "wrong": "Your clue was about coffee. More coffee grows in a different country.",
+  "source": {
+   "name": "USDA, Coffee: World Markets and Trade, July 2026",
+   "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf",
+   "quote": "The forecast for 2026/27 is a record 71.9 million bags for Brazil. Vietnam is next, with \"a record 32.5 million\".",
+   "checked": "2026-12-31"
+  },
+  "also": [],
+  "recheck": "2027-07-31"
+ },
+ {
+  "id": "brazil-amazon",
+  "place": "brazil",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "The Amazon River flows across Brazil to the Atlantic Ocean.",
+  "short": "The Amazon River meets the Atlantic there",
+  "clues": [
+   "They said they wanted to ride the Amazon River all the way to the Atlantic Ocean.",
+   "They are going to the place where the Amazon River pours into the Atlantic Ocean.",
+   "They asked for a very long boat trip: east on the Amazon, until it reaches the sea."
+  ],
+  "help": "The Amazon starts in the mountains of Peru and flows more than 4,000 miles east across South America.",
+  "wrong": "Your clue was about where the Amazon River meets the Atlantic Ocean. That is not here.",
+  "source": {
+   "name": "NASA Earth Observatory, Mouth of the Amazon",
+   "url": "https://earthobservatory.nasa.gov/images/1161/mouth-of-the-amazon",
+   "quote": "The page says the river flows more than 4,000 miles eastward across Brazil.",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "peru"
+  ]
+ },
+ {
+  "id": "brazil-largest",
+  "place": "brazil",
+  "topic": "Countries and continents",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Brazil is the largest country in South America.",
+  "short": "The largest country in South America",
+  "clues": [
+   "They are going to South America. They picked the largest country on that continent.",
+   "They measured all the countries in South America and chose the biggest one.",
+   "They said, \"I need lots of room to hide. I will take the largest country in South America.\""
+  ],
+  "help": "South America is the continent south of Mexico and Central America. Look for the country that takes up the most space.",
+  "wrong": "Your clue was about the largest country in South America. This is not it.",
+  "source": {
+   "name": "National Geographic Kids, Brazil",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/brazil",
+   "quote": "\"Brazil is the largest country in South America and the fifth largest nation in the world.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "brazil-anteater",
+  "place": "brazil",
+  "topic": "Animals and homes",
+  "std": "None. An extra he will enjoy",
+  "fact": "Giant anteaters live in Central and South America, and that includes Brazil.",
+  "short": "Giant anteaters live in Central and South America",
+  "clues": [
+   "They asked how to spot a wild giant anteater. I told them to try South America.",
+   "They are looking for the home of the giant anteater, on the same continent as the Amazon.",
+   "They want to follow a giant anteater across the grasslands of South America."
+  ],
+  "help": "Giant anteaters live in Central and South America. South America is the continent below them on the map.",
+  "wrong": "Your clue was about giant anteaters. Wild ones do not live here.",
+  "source": {
+   "name": "Smithsonian's National Zoo, Giant anteater",
+   "url": "https://nationalzoo.si.edu/animals/giant-anteater",
+   "quote": "\"Giant anteaters are found throughout Central and South America except for Guatemala, Uruguay and El Salvador\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "peru",
+   "mexico"
+  ],
+  "animal": "anteater"
+ },
+ {
+  "id": "australia-continent",
+  "place": "australia",
+  "topic": "Countries and continents",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Australia is the only country that covers a whole continent.",
+  "short": "One country, one whole continent",
+  "clues": [
+   "They bought a map of the only country that covers a whole continent.",
+   "They said, \"Where I am going, the country and the continent are the same.\"",
+   "They wanted a continent with just one country on it, all the way across."
+  ],
+  "help": "There are seven continents. Most have many countries. Look for one big piece of land with one name on it.",
+  "wrong": "Your clue was about a country that covers a whole continent. This place does not.",
+  "source": {
+   "name": "National Geographic Kids, Australia",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/australia",
+   "quote": "\"Australia is the only country in the world that covers an entire continent.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "antarctica"
+  ]
+ },
+ {
+  "id": "australia-winter",
+  "place": "australia",
+  "topic": "Hemispheres and climate",
+  "std": "None directly. An extra that helps him read the map",
+  "fact": "In Australia, July is winter.",
+  "short": "July is winter there",
+  "clues": [
+   "I told them to pack a coat for July. July is winter where they are going.",
+   "They said winter where they are going is June, July and August.",
+   "They laughed at our summer. \"In July,\" they said, \"it is winter where I am going.\""
+  ],
+  "help": "When it is summer north of the equator, it is winter south of it. The dashed line on the map is the equator.",
+  "wrong": "Your clue was about winter in July. Here, July is not winter.",
+  "source": {
+   "name": "Australian Bureau of Meteorology",
+   "url": "https://www.bom.gov.au/news-and-media/solstices-equinoxes-and-the-seasons",
+   "quote": "Winter is \"the coolest 3 months: June, July and August.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "brazil",
+   "peru",
+   "madagascar",
+   "antarctica",
+   "kenya"
+  ]
+ },
+ {
+  "id": "australia-reef",
+  "place": "australia",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "The Great Barrier Reef, the largest living structure on Earth, is in Australia.",
+  "short": "The Great Barrier Reef is there",
+  "clues": [
+   "They packed a snorkel. They want to swim at the Great Barrier Reef.",
+   "They are off to swim beside the largest living structure on Earth. It is a reef made by tiny sea animals.",
+   "They asked about coral, fish and the Great Barrier Reef."
+  ],
+  "help": "The Great Barrier Reef is in warm water off the northeast coast of a very big island country, south of the equator.",
+  "wrong": "Your clue was about the Great Barrier Reef. It is not off this coast.",
+  "source": {
+   "name": "National Geographic Kids, Australia",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/australia",
+   "quote": "\"The Great Barrier Reef is the largest living structure on Earth.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "australia-platypus",
+  "place": "australia",
+  "topic": "Animals and homes",
+  "std": "None. An extra he will enjoy",
+  "fact": "Wild platypuses live only in Australia.",
+  "short": "Wild platypuses live only there",
+  "clues": [
+   "They hoped to see a platypus in the wild. There is only one country for that.",
+   "They have gone looking for an animal with a duck-like bill and fur, in the one country where it lives.",
+   "They asked, \"Where do wild platypuses live?\" Then they bought a ticket."
+  ],
+  "help": "Platypuses live in streams in the east and south of a country that lies between the Indian and Pacific Oceans.",
+  "wrong": "Your clue was about wild platypuses. There are none here.",
+  "source": {
+   "name": "San Diego Zoo, Platypus",
+   "url": "https://animals.sandiegozoo.org/animals/platypus",
+   "quote": "Platypuses \"only live in eastern and southern Australia.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [],
+  "animal": "platypus"
+ },
+ {
+  "id": "japan-islands",
+  "place": "japan",
+  "topic": "Countries and continents",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Japan is a string of islands on the eastern edge of Asia.",
+  "short": "A string of islands on the eastern edge of Asia",
+  "clues": [
+   "They are going to a country that is a string of islands on the eastern edge of Asia.",
+   "They said the country has four main islands, right at the east side of Asia.",
+   "They will need boats and bridges. The whole country is islands, just east of the rest of Asia."
+  ],
+  "help": "Find Asia, the biggest continent. Go to its right-hand edge, which is east. Look for a chain of islands in the Pacific Ocean.",
+  "wrong": "Your clue was about a string of islands east of Asia. This place does not match.",
+  "source": {
+   "name": "National Geographic Kids, Japan",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/japan",
+   "quote": "\"Japan is an archipelago, or string of islands, on the eastern edge of Asia.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "japan-fuji",
+  "place": "japan",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Mount Fuji, a cone-shaped volcano, is the highest peak in Japan.",
+  "short": "Mount Fuji is there",
+  "clues": [
+   "They want to climb Mount Fuji, a volcano shaped like a cone.",
+   "They showed me a picture of a snowy, cone-shaped volcano called Fuji.",
+   "They said the highest peak in the country they are going to is a volcano named Mount Fuji."
+  ],
+  "help": "Mount Fuji is on an island country in the Pacific Ocean, just east of the rest of Asia.",
+  "wrong": "Your clue was about Mount Fuji. That volcano is in a different country.",
+  "source": {
+   "name": "National Geographic Kids, Japan",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/japan",
+   "quote": "\"The highest peak is Mount Fuji, a cone-shaped volcano considered sacred by many Japanese.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "japan-macaque",
+  "place": "japan",
+  "topic": "Animals and homes",
+  "std": "None. An extra he will enjoy",
+  "fact": "Japanese macaques, or snow monkeys, live on the islands of Japan.",
+  "short": "Snow monkeys live on its islands",
+  "clues": [
+   "They want to see snow monkeys sitting in hot springs, on the islands where they live.",
+   "They heard about monkeys that warm up in hot water heated by volcanoes. They are flying to those islands.",
+   "They asked where snow monkeys come from. I told them: islands off the east side of Asia."
+  ],
+  "help": "Snow monkeys live on several islands of a country in the Pacific Ocean, east of the rest of Asia.",
+  "wrong": "Your clue was about snow monkeys. They do not come from here.",
+  "source": {
+   "name": "Animal Diversity Web, Japanese macaque",
+   "url": "https://animaldiversity.org/accounts/Macaca_fuscata",
+   "quote": "\"They are found on three southern main islands of Japan: Honshu, Shikoku, and Kyushu, as well as a few smaller islands.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [],
+  "animal": "macaque"
+ },
+ {
+  "id": "kenya-equator",
+  "place": "kenya",
+  "topic": "Hemispheres and climate",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "The equator runs through Kenya, in East Africa.",
+  "short": "The equator crosses it, in East Africa",
+  "clues": [
+   "They want to stand on the equator, on the east side of Africa.",
+   "They are going to East Africa, to a country with one part north of the equator and one part south of it.",
+   "They followed the dashed line around the globe to East Africa and said, \"Here!\""
+  ],
+  "help": "The equator is the dashed line on the map. It goes around the middle of the Earth. Follow it to the right-hand side of Africa.",
+  "wrong": "Your clue was about the place where the equator crosses East Africa. This is not it.",
+  "source": {
+   "name": "Embassy of Kenya in Bangkok, Country profile",
+   "url": "https://kenyaembassybangkok.mfa.go.ke/country-profile.html",
+   "quote": "\"Kenya is strategically located on the equator in East Africa\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "kenya-tea",
+  "place": "kenya",
+  "topic": "Farms, goods and trade",
+  "std": "Econ4.e: how regions specialize (suggested for grade 3)",
+  "fact": "Kenya is a top tea seller. In 2018 it sold more tea to other countries than anyone else.",
+  "short": "A top seller of tea, in Africa",
+  "clues": [
+   "They bought a box of tea and asked which country in Africa sold more tea to the world than anyone else in 2018.",
+   "They are going to a country in Africa that sells most of the tea it grows to other countries.",
+   "They want to see the big tea farms in East Africa. That country was the world's top tea seller in 2018."
+  ],
+  "help": "Look at the east side of Africa, where the equator crosses it.",
+  "wrong": "Your clue was about a top tea seller in Africa. This is not it.",
+  "source": {
+   "name": "Food and Agriculture Organization of the United Nations, Tea",
+   "url": "https://www.fao.org/newsroom/story/Tea-a-love-that-has-stood-the-test-of-time/en",
+   "quote": "\"In 2018, Kenya was actually the largest tea exporter in the world, exporting 80 percent of tea produced.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [],
+  "recheck": "2027-12-31"
+ },
+ {
+  "id": "kenya-rift",
+  "place": "kenya",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "The Great Rift Valley, a giant tear in the Earth's crust, runs through Kenya.",
+  "short": "The Great Rift Valley, near Nairobi",
+  "clues": [
+   "They are off to Nairobi, then west to look down into the Great Rift Valley.",
+   "They said the ground there has a giant tear in it, called the Great Rift Valley. It is near the city of Nairobi.",
+   "They want to see lakes at the bottom of the Great Rift Valley, in East Africa."
+  ],
+  "help": "Nairobi is a capital city in East Africa, close to the equator.",
+  "wrong": "Your clue was about the Great Rift Valley near Nairobi. That is not here.",
+  "source": {
+   "name": "National Geographic Kids, Kenya",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/kenya",
+   "quote": "\"West of Nairobi the land descends to the Great Rift Valley, a 4,000-mile (6,400-kilometer) tear in the Earth's crust.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "mexico-border",
+  "place": "mexico",
+  "topic": "Countries and continents",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Mexico is the country on the southern border of the United States.",
+  "short": "The country just south of the United States",
+  "clues": [
+   "They are leaving for the country that touches the United States on the south side.",
+   "They started in Texas and drove south over the border, into the next country.",
+   "They said the United States has two neighbors by land. They picked the southern one."
+  ],
+  "help": "South is toward the bottom of the map. Find the United States, then look right below it.",
+  "wrong": "Your clue was about the country just south of the United States. This is not it.",
+  "source": {
+   "name": "WorldAtlas, What countries border the United States?",
+   "url": "https://worldatlas.com/articles/what-countries-border-the-united-states.html",
+   "quote": "\"With a land border that stretches 7,593 miles, the United States borders Canada in the north and Mexico in the south.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "mexico-flag",
+  "place": "mexico",
+  "topic": "People and history",
+  "std": "History, which these standards cover in grades 3-5",
+  "fact": "Mexico's flag shows an eagle on a cactus, eating a snake.",
+  "short": "Its flag has an eagle on a cactus",
+  "clues": [
+   "Their flag had an eagle standing on a cactus, eating a snake.",
+   "They told me an old legend about an eagle, a snake and a cactus. It is on the flag where they are going.",
+   "I saw the flag on their bag: green, white and red, with an eagle on a cactus."
+  ],
+  "help": "The legend is about where to build a great city. That city is now the capital of a country in North America.",
+  "wrong": "Your clue was about a flag with an eagle on a cactus. This place has a different flag.",
+  "source": {
+   "name": "National Geographic Kids, Mexico",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/mexico",
+   "quote": "\"This illustration of an eagle eating a snake on top of a cactus shows the legend\" and \"The symbol is still used on Mexico's flag today.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "mexico-axolotl",
+  "place": "mexico",
+  "topic": "Animals and homes",
+  "std": "None. An extra he will enjoy",
+  "fact": "Wild axolotls come from lakes just outside Mexico City.",
+  "short": "Axolotls come from lakes near its capital",
+  "clues": [
+   "They want to see where axolotls come from. It is only two lakes in the whole world.",
+   "They are looking for a wild axolotl. They need to go to the lakes beside this country's capital city.",
+   "They asked about a pink animal with feathery gills, and which country its lakes are in."
+  ],
+  "help": "Those lakes are beside one of the biggest cities in North America, south of the United States.",
+  "wrong": "Your clue was about wild axolotls. Their lakes are in a different country.",
+  "source": {
+   "name": "San Diego Zoo Wildlife Explorers, Axolotl",
+   "url": "https://sdzwildlifeexplorers.org/animals/axolotl",
+   "quote": "\"They inhabit only two lakes in the entire world. Both are just outside of Mexico City.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [],
+  "animal": "axolotl"
+ },
+ {
+  "id": "canada-second",
+  "place": "canada",
+  "topic": "Countries and continents",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Canada is the second largest country in the world.",
+  "short": "The second largest country in the world",
+  "clues": [
+   "They want lots of space. They are going to the second largest country in the world.",
+   "They said only one country on Earth is bigger than the one they are going to.",
+   "They are flying to a huge country. It is number two in the world for size, but not many people live there."
+  ],
+  "help": "It stretches across six time zones, in the north of North America.",
+  "wrong": "Your clue was about the second largest country in the world. This is not it.",
+  "source": {
+   "name": "National Geographic Kids, Canada",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/canada",
+   "quote": "\"It is the second largest country in the world, but it has only one-half of one percent of the world's population.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "canada-border",
+  "place": "canada",
+  "topic": "Countries and continents",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Canada is the country on the northern border of the United States.",
+  "short": "The country just north of the United States",
+  "clues": [
+   "They are leaving for the country that touches the United States on the north side.",
+   "They drove north from Minnesota, over the border, into the next country.",
+   "They said the United States has two neighbors by land. They picked the northern one."
+  ],
+  "help": "North is toward the top of the map. Find the United States, then look right above it.",
+  "wrong": "Your clue was about the country just north of the United States. This is not it.",
+  "source": {
+   "name": "WorldAtlas, What countries border the United States?",
+   "url": "https://worldatlas.com/articles/what-countries-border-the-united-states.html",
+   "quote": "\"With a land border that stretches 7,593 miles, the United States borders Canada in the north and Mexico in the south.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "canada-beaver",
+  "place": "canada",
+  "topic": "Animals and homes",
+  "std": "None. An extra he will enjoy",
+  "fact": "The beaver is an official symbol of Canada.",
+  "short": "The beaver is its official symbol",
+  "clues": [
+   "They want to visit the country that chose the beaver as an official symbol.",
+   "They said a country made a dam-building animal one of its symbols, back in 1975. That is where they are going.",
+   "They asked which country picked the beaver to stand for it, along with the maple leaf."
+  ],
+  "help": "This country also has a red maple leaf on its flag.",
+  "wrong": "Your clue was about the country with the beaver as its symbol. This is not it.",
+  "source": {
+   "name": "Government of Canada, Official symbols of Canada",
+   "url": "https://www.canada.ca/en/canadian-heritage/services/official-symbols-canada.html",
+   "quote": "\"It became an official symbol of Canada on March 24, 1975, when the National Symbol of Canada Act received royal assent.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [],
+  "animal": "beaver"
+ },
+ {
+  "id": "india-cats",
+  "place": "india",
+  "topic": "Animals and homes",
+  "std": "None. An extra he will enjoy",
+  "fact": "India is the only country in the world with both wild lions and wild tigers.",
+  "short": "The only country with both lions and tigers",
+  "clues": [
+   "They want to see wild lions and wild tigers in one trip. Only one country has both.",
+   "They said, \"Lions live in Africa, but I know a country in Asia that has lions and tigers.\"",
+   "They packed two notebooks: one for tigers, one for lions, and just one plane ticket."
+  ],
+  "help": "Wild tigers live in Asia. Look for the country in Asia that points down into the ocean like a triangle.",
+  "wrong": "Your clue was about a country with both lions and tigers. This one does not have both.",
+  "source": {
+   "name": "National Geographic Kids, India",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/india",
+   "quote": "\"It is the only country in the world with both lions and tigers.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "india-taj",
+  "place": "india",
+  "topic": "People and history",
+  "std": "History, which these standards cover in grades 3-5",
+  "fact": "The Taj Mahal is in India. It was finished in 1653.",
+  "short": "The Taj Mahal is there",
+  "clues": [
+   "They want to see the Taj Mahal, a famous white building that was finished in 1653.",
+   "They had a postcard of a white marble dome with four tall towers. It said Taj Mahal.",
+   "They asked how to get to the Taj Mahal. I told them to fly to southern Asia."
+  ],
+  "help": "The Taj Mahal is in southern Asia, in a big country just south of the Himalaya mountains.",
+  "wrong": "Your clue was about the Taj Mahal. It is in a different country.",
+  "source": {
+   "name": "National Geographic Kids, India",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/india",
+   "quote": "\"The Taj Mahal, an Indian landmark, was completed in 1653.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "india-peninsula",
+  "place": "india",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Most of India is a peninsula, with water on three sides.",
+  "short": "A peninsula in Asia, with water on three sides",
+  "clues": [
+   "They are going to a big country in southern Asia with the sea on three sides.",
+   "They told me a peninsula is land with water on three sides. Then they pointed to a huge one in southern Asia.",
+   "They want to walk along the sea on the west, the south and the east of one country in Asia."
+  ],
+  "help": "A peninsula sticks out into the water. Look along the bottom of Asia for land shaped like a triangle.",
+  "wrong": "Your clue was about a big peninsula in southern Asia. This is not it.",
+  "source": {
+   "name": "National Geographic Kids, India",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/india",
+   "quote": "\"Most of India forms a peninsula, which means it is surrounded by water on three sides.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "madagascar-wild",
+  "place": "madagascar",
+  "topic": "Rivers, seas and land",
+  "std": "None. An extra he will enjoy",
+  "fact": "Almost 90 percent of the plants and animals on Madagascar live nowhere else.",
+  "short": "An island where most wildlife lives nowhere else",
+  "clues": [
+   "They are going to an island near Africa where about 9 of every 10 kinds of plants and animals live nowhere else.",
+   "They said, \"On that island, almost every plant and animal is one you can't find anywhere else in the world.\"",
+   "They want to see animals that live on just one big island, east of Africa."
+  ],
+  "help": "It is a very big island in the Indian Ocean, off the southeast coast of Africa.",
+  "wrong": "Your clue was about an island near Africa with its own special wildlife. This is not it.",
+  "source": {
+   "name": "National Geographic Kids, Madagascar",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/madagascar",
+   "quote": "\"Almost 90 percent of the plants and animals living on Madagascar aren't found anywhere else in the world.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "madagascar-baobab",
+  "place": "madagascar",
+  "topic": "Countries and continents",
+  "std": "None. An extra he will enjoy",
+  "fact": "The baobab is the national tree of Madagascar, a big island near Africa.",
+  "short": "The baobab is its national tree",
+  "clues": [
+   "They want to see baobab trees on the island where they are the national tree.",
+   "They showed me a tree with a trunk like a giant bottle: a baobab. It is the national tree of a big island.",
+   "They are off to an island near Africa, to stand under its national tree, the baobab."
+  ],
+  "help": "Look for a very big island off the southeast coast of Africa.",
+  "wrong": "Your clue was about an island with the baobab as its national tree. This is not it.",
+  "source": {
+   "name": "National Geographic Kids, Madagascar",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/madagascar",
+   "quote": "\"The baobab tree is the national tree of Madagascar.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "kenya"
+  ]
+ },
+ {
+  "id": "madagascar-lemur",
+  "place": "madagascar",
+  "topic": "Animals and homes",
+  "std": "None. An extra he will enjoy",
+  "fact": "Wild ring-tailed lemurs live only in Madagascar.",
+  "short": "Ring-tailed lemurs live only there",
+  "clues": [
+   "They want to meet wild ring-tailed lemurs. Only one island has them.",
+   "They asked about animals with black and white rings on their tails, and the one island they come from.",
+   "They said, \"I will hide with the lemurs.\" So they are flying to the lemurs' island."
+  ],
+  "help": "Lemurs come from a very big island in the Indian Ocean, near Africa.",
+  "wrong": "Your clue was about ring-tailed lemurs. Wild ones do not live here.",
+  "source": {
+   "name": "Animal Diversity Web, Ring-tailed lemur",
+   "url": "https://animaldiversity.org/accounts/Lemur_catta/",
+   "quote": "\"Ring-tailed lemurs are found only in southern and southwestern Madagascar.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [],
+  "animal": "lemur"
+ },
+ {
+  "id": "antarctica-pole",
+  "place": "antarctica",
+  "topic": "Countries and continents",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Antarctica covers the South Pole.",
+  "short": "The South Pole is there",
+  "clues": [
+   "They are going as far south as anyone can go: the South Pole.",
+   "They turned the globe upside down and pointed to the very bottom, at the South Pole.",
+   "They said, \"When I get there, every direction will be north.\" They must mean the South Pole."
+  ],
+  "help": "The South Pole is at the bottom of the globe. A whole continent covers it.",
+  "wrong": "Your clue was about the South Pole. You need to go farther south.",
+  "source": {
+   "name": "NASA, What Is Antarctica?",
+   "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-antarctica/",
+   "quote": "\"Antarctica covers Earth's South Pole.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "antarctica-coldest",
+  "place": "antarctica",
+  "topic": "Hemispheres and climate",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Antarctica is the coldest place on Earth.",
+  "short": "The coldest place on Earth",
+  "clues": [
+   "They bought the warmest coat I sell. They are going to the coldest place on Earth.",
+   "They are headed for a continent that is almost all ice. It once got down to 129 degrees below zero.",
+   "They said no one can live there for very long, because it is the coldest place on Earth."
+  ],
+  "help": "It is a continent, and ice covers nearly all of it. Look at the very bottom of the map.",
+  "wrong": "Your clue was about the coldest place on Earth. It is colder somewhere else.",
+  "source": {
+   "name": "NASA, What Is Antarctica?",
+   "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-antarctica/",
+   "quote": "\"Antarctica is the coldest place on Earth.\" \"The lowest temperature ever recorded in Antarctica was minus 89.4 C (minus 129 F).\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "antarctica-penguin",
+  "place": "antarctica",
+  "topic": "Animals and homes",
+  "std": "None. An extra he will enjoy",
+  "fact": "Emperor penguins live on the ice of Antarctica.",
+  "short": "Emperor penguins live on its ice",
+  "clues": [
+   "They want to stand on the ice with emperor penguins.",
+   "They asked which continent emperor penguins live on. Then they put on three pairs of socks.",
+   "They are looking for the biggest crowd of emperor penguins they can find."
+  ],
+  "help": "Emperor penguins live on ice, far south of every city in the world.",
+  "wrong": "Your clue was about emperor penguins. They do not live here.",
+  "source": {
+   "name": "Woods Hole Oceanographic Institution, Emperor penguin",
+   "url": "https://www.whoi.edu/?p=586637",
+   "quote": "Emperor penguins \"live mostly on Antarctic ice\".",
+   "checked": "2026-12-31"
+  },
+  "also": [],
+  "animal": "penguin"
+ },
+ {
+  "id": "peru-machu",
+  "place": "peru",
+  "topic": "People and history",
+  "std": "History, which these standards cover in grades 3-5",
+  "fact": "The Inca built Machu Picchu, a city high in the Andes, in Peru.",
+  "short": "The Inca built Machu Picchu there",
+  "clues": [
+   "They want to climb up to Machu Picchu, a stone city the Inca built long ago.",
+   "They asked about the Inca people and their city high in the Andes mountains, Machu Picchu.",
+   "They had a photo of old stone walls on a green mountaintop. On the back it said Machu Picchu."
+  ],
+  "help": "Machu Picchu is in the Andes, the long mountains on the west side of South America.",
+  "wrong": "Your clue was about Machu Picchu. It is in a different country.",
+  "source": {
+   "name": "National Geographic Kids, Peru",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/peru",
+   "quote": "\"The Inca also built Machu Picchu, a famous and mysterious ancient city in the Andes.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "peru-llama",
+  "place": "peru",
+  "topic": "Farms, goods and trade",
+  "std": "Econ4.e: how regions specialize (suggested for grade 3)",
+  "fact": "In Peru, people have used llamas to carry things for centuries.",
+  "short": "Llamas carry loads in its mountains",
+  "clues": [
+   "They are going to the Andes, where llamas have carried people's goods for centuries.",
+   "They have too many bags, so they want a llama to carry them through the mountains of South America.",
+   "They asked me which animal carries packs in the Andes mountains. A llama, of course!"
+  ],
+  "help": "Llamas come from the Andes, the long mountains on the west side of South America.",
+  "wrong": "Your clue was about llamas carrying loads in the Andes. The Andes are not here.",
+  "source": {
+   "name": "National Geographic Kids, Peru",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/peru",
+   "quote": "\"In Peru, llamas have been used as pack animals for centuries.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "peru-andes",
+  "place": "peru",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "The Andes, the second highest mountain range in the world, run through Peru.",
+  "short": "The Andes mountains run through it",
+  "clues": [
+   "They want to cross the Andes, the second highest mountains in the world.",
+   "They are going to the high mountains on the west side of South America: the Andes.",
+   "They said the Inca thought these mountains were gods. The mountains are called the Andes."
+  ],
+  "help": "The Andes run down the west side of South America, close to the Pacific Ocean.",
+  "wrong": "Your clue was about the Andes mountains. They do not run through here.",
+  "source": {
+   "name": "National Geographic Kids, Peru",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/peru",
+   "quote": "\"The second highest mountain range in the world runs through Peru.\" \"These peaks, called the Andes, are so tall and forbidding that the ancient Inca people thought they were gods.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "nepal-everest",
+  "place": "nepal",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Mount Everest, the highest mountain in the world, is in Nepal, on its border with China.",
+  "short": "Mount Everest is there",
+  "clues": [
+   "They want to climb the highest mountain in the world, Mount Everest.",
+   "They bought ropes, boots and a flag for the top of Mount Everest.",
+   "They said the mountain where they are going is 29,035 feet tall. No other one is higher."
+  ],
+  "help": "Mount Everest is in the Himalayas, the mountains between India and China.",
+  "wrong": "Your clue was about Mount Everest. It is not here.",
+  "source": {
+   "name": "National Geographic Kids, Nepal",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/nepal",
+   "quote": "\"Mount Everest rises to 29,035 feet (8,850 meters) and is the world's highest peak.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "china"
+  ]
+ },
+ {
+  "id": "nepal-between",
+  "place": "nepal",
+  "topic": "Countries and continents",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Nepal lies between China and India.",
+  "short": "A small country between China and India",
+  "clues": [
+   "They are going to a small country with two giant neighbors: China on one side and India on the other.",
+   "They said, \"North of it is China. South of it is India. I am going in between.\"",
+   "They drew a sandwich. China was the top slice, India was the bottom slice, and they circled the middle."
+  ],
+  "help": "Find India and China on the map. Look at the mountains between them.",
+  "wrong": "Your clue was about a country between China and India. This is not it.",
+  "source": {
+   "name": "National Geographic Kids, Nepal",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/nepal",
+   "quote": "\"Nepal lies between China and India in South Asia.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "nepal-panda",
+  "place": "nepal",
+  "topic": "Animals and homes",
+  "std": "None. An extra he will enjoy",
+  "fact": "Red pandas live in the eastern Himalayas, in countries such as Nepal.",
+  "short": "Red pandas live in the Himalayas",
+  "clues": [
+   "They want to find wild red pandas, high in the Himalaya mountains.",
+   "They asked where red pandas live. I said: in cool forests in the Himalayas.",
+   "They are going to the Himalayas to look up into the trees for red pandas."
+  ],
+  "help": "The Himalayas are the highest mountains in the world. They run between India and China.",
+  "wrong": "Your clue was about red pandas in the Himalayas. Those mountains are not here.",
+  "source": {
+   "name": "World Wildlife Fund, Red panda facts",
+   "url": "https://www.worldwildlife.org/stories/where-do-red-pandas-live-and-other-red-panda-facts",
+   "quote": "\"Red pandas live in the Eastern Himalayas in places like China, Nepal, and Bhutan.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "china",
+   "india"
+  ],
+  "animal": "redpanda"
+ },
+ {
+  "id": "iceland-volcanoes",
+  "place": "iceland",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Iceland is an island country with about 200 volcanoes.",
+  "short": "A northern island with about 200 volcanoes",
+  "clues": [
+   "They are going to an island in the far north that has ice on top and about 200 volcanoes.",
+   "They said one third of all the lava on Earth has come out on one island in the north Atlantic.",
+   "They packed mittens and a volcano book. The island they are going to has about 200 volcanoes."
+  ],
+  "help": "It is in the north Atlantic Ocean, between Canada and the rest of Europe.",
+  "wrong": "Your clue was about a northern island with about 200 volcanoes. This is not it.",
+  "source": {
+   "name": "National Geographic Kids, Iceland",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/iceland",
+   "quote": "\"Iceland contains about 200 volcanoes and has one-third of Earth's total lava flow.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "japan"
+  ]
+ },
+ {
+  "id": "iceland-parliament",
+  "place": "iceland",
+  "topic": "People and history",
+  "std": "History, which these standards cover in grades 3-5",
+  "fact": "Iceland has the oldest parliament in the world that is still meeting.",
+  "short": "The world's oldest parliament that still meets",
+  "clues": [
+   "They want to visit the oldest parliament in the world. A parliament is a group that makes laws.",
+   "They said lawmakers in a cold island country have been meeting longer than any others.",
+   "They asked about the Althingi, the group that has made laws for a northern island since long ago."
+  ],
+  "help": "The parliament is called the Althingi. The country is an island in the north Atlantic Ocean.",
+  "wrong": "Your clue was about the world's oldest parliament. It meets in a different country.",
+  "source": {
+   "name": "National Geographic Kids, Iceland",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/iceland",
+   "quote": "\"Althingi is the world's oldest continuous parliament.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "iceland-puffin",
+  "place": "iceland",
+  "topic": "Animals and homes",
+  "std": "None. An extra he will enjoy",
+  "fact": "More than half of all Atlantic puffins nest in Iceland.",
+  "short": "More than half of all Atlantic puffins nest there",
+  "clues": [
+   "They want to see puffins on their nests. More than half of all Atlantic puffins use one island country.",
+   "They asked which country has the most nesting Atlantic puffins. It is a cold island.",
+   "They are off to a northern island to see seabirds with bright, colorful beaks. More of them nest there than anywhere else."
+  ],
+  "help": "It is an island in the north Atlantic Ocean, between Canada and the rest of Europe.",
+  "wrong": "Your clue was about where most Atlantic puffins nest. This is not it.",
+  "source": {
+   "name": "National Geographic, Atlantic puffin",
+   "url": "https://www.nationalgeographic.com/animals/birds/facts/atlantic-puffin",
+   "quote": "\"Iceland is the breeding home of perhaps 60 percent of the world's Atlantic puffins.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "canada"
+  ],
+  "animal": "puffin"
+ },
+ {
+  "id": "china-wall",
+  "place": "china",
+  "topic": "People and history",
+  "std": "History, which these standards cover in grades 3-5",
+  "fact": "The Great Wall was built across China to protect it.",
+  "short": "The Great Wall is there",
+  "clues": [
+   "They want to walk on the Great Wall, which is more than 12,000 miles long.",
+   "They said people worked on one wall for about 2,000 years, to keep a country safe.",
+   "They bought new shoes for a very long walk along the Great Wall."
+  ],
+  "help": "The Great Wall is in a very big country in eastern Asia.",
+  "wrong": "Your clue was about the Great Wall. It is in a different country.",
+  "source": {
+   "name": "UNESCO World Heritage Centre, The Great Wall",
+   "url": "https://whc.unesco.org/en/list/438/",
+   "quote": "\"continuously built from the 3rd century BC to the 17th century AD\", \"with a total length of more than 20,000 kilometers\". \"Its purpose was to protect China from outside aggression\".",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "china-paper",
+  "place": "china",
+  "topic": "People and history",
+  "std": "History, which these standards cover in grades 3-5",
+  "fact": "Paper, printing and the magnetic compass were invented in China.",
+  "short": "Paper and the compass were invented there",
+  "clues": [
+   "They wrote me a note and said, \"Paper was invented where I am going.\"",
+   "They want to see the country that gave the world the magnetic compass, paper and silk.",
+   "They said a country in Asia invented printing, paper and gunpowder. They are flying there now."
+  ],
+  "help": "Look at eastern Asia. It is a very big country with a long coast on the Pacific Ocean.",
+  "wrong": "Your clue was about the country that invented paper and the compass. This is not it.",
+  "source": {
+   "name": "National Geographic Kids, China",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/china",
+   "quote": "\"The Chinese invented paper, the magnetic compass, printing, porcelain, silk, and gunpowder, among other things.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "china-panda",
+  "place": "china",
+  "topic": "Animals and homes",
+  "std": "None. An extra he will enjoy",
+  "fact": "Wild giant pandas live only in the mountains of China.",
+  "short": "Wild giant pandas live only there",
+  "clues": [
+   "They want to see a giant panda in the wild. Only one country has them.",
+   "They asked for the way to misty mountains full of bamboo, where the only wild giant pandas live.",
+   "They said, \"Black and white bears, here I come!\" Those bears live wild in just one country."
+  ],
+  "help": "Giant pandas live in cool mountain forests in the middle of a very big country in Asia.",
+  "wrong": "Your clue was about wild giant pandas. There are none here.",
+  "source": {
+   "name": "National Geographic Kids, China",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/china",
+   "quote": "\"The giant panda lives in the misty mountains of southwest China and nowhere else on Earth.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [],
+  "animal": "giantpanda"
+ },
+ {
+  "id": "wisconsin-lakes",
+  "place": "wisconsin",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Wisconsin touches two Great Lakes: Lake Superior on the north and Lake Michigan on the east.",
+  "short": "It touches Lake Superior and Lake Michigan",
+  "clues": [
+   "They want to swim in Lake Superior in the morning and Lake Michigan in the afternoon.",
+   "They are going where Lake Superior is on the north side and Lake Michigan is on the east side.",
+   "They asked about the Great Lakes. They want the place with Michigan to its east and Superior to its north."
+  ],
+  "help": "The Great Lakes are in the middle of North America. You may know this place very well!",
+  "wrong": "Your clue was about a place that touches Lake Superior and Lake Michigan. This one does not touch both.",
+  "source": {
+   "name": "National Geographic Kids, Wisconsin",
+   "url": "https://kids.nationalgeographic.com/geography/states/article/wisconsin",
+   "quote": "\"This midwestern state is bordered by Minnesota, Michigan, and Lake Superior in the north, Lake Michigan in the east\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "wisconsin-cranberries",
+  "place": "wisconsin",
+  "topic": "Farms, goods and trade",
+  "std": "Econ4.e: how regions specialize (suggested for grade 3)",
+  "fact": "Wisconsin grows more cranberries than any other state, about 60 of every 100 grown in the country.",
+  "short": "It grows the most cranberries in the United States",
+  "clues": [
+   "They want fresh cranberries, from the place that grows more than half of all the ones in the United States.",
+   "They asked where the cranberries on a Thanksgiving table come from. Then they went to see the farms.",
+   "They packed tall boots for walking in a cranberry marsh, in the top cranberry state."
+  ],
+  "help": "This state is in the Midwest, beside Lake Michigan. You may know it very well!",
+  "wrong": "Your clue was about the top place for cranberries in the United States. This is not it.",
+  "source": {
+   "name": "USDA Economic Research Service, Charts of Note",
+   "url": "https://www.ers.usda.gov/data-products/charts-of-note/113512",
+   "quote": "\"Wisconsin, the top-producing State, typically harvests around 60 percent of the U.S. crop.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [],
+  "recheck": "2027-11-30"
+ },
+ {
+  "id": "wisconsin-cheese",
+  "place": "wisconsin",
+  "topic": "Farms, goods and trade",
+  "std": "Econ4.e: how regions specialize (suggested for grade 3)",
+  "fact": "Wisconsin makes more cheese than any other state, about a quarter of the country's cheese.",
+  "short": "It makes the most cheese in the United States",
+  "clues": [
+   "They followed the smell of cheese to the place that makes the most of it in the United States.",
+   "They said one state makes a quarter of all the cheese in the country. They want lunch there.",
+   "They asked for squeaky cheese curds, from the top cheese state."
+  ],
+  "help": "This state is in the Midwest, beside Lake Michigan. You may know it very well!",
+  "wrong": "Your clue was about the top cheese state. This is not it.",
+  "source": {
+   "name": "Dairy Foods, Wisconsin specialty cheese",
+   "url": "https://www.dairyfoods.com/articles/98433-more-than-half-of-the-nations-specialty-cheese-comes-from-wisconsin",
+   "quote": "Wisconsin \"continues to lead the nation in total production\", with \"3.6 billion pounds of cheese produced in 2024, or 25% of the nation's supply.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [],
+  "recheck": "2027-12-31"
+ },
+ {
+  "id": "wisconsin-nations",
+  "place": "wisconsin",
+  "topic": "People and history",
+  "std": "Geog2.a: groups of people in the state and country (suggested for grade 3)",
+  "fact": "Eleven Native American tribes live in Wisconsin today.",
+  "short": "Eleven Native American tribes live there today",
+  "clues": [
+   "They are visiting a place where eleven Native American tribes live today. One of them is the Menominee.",
+   "They want to learn from the Menominee people, one of the eleven tribes in the place they are going.",
+   "They said people lived there long before it was a state, and eleven tribes still do."
+  ],
+  "help": "The Menominee people have lived near the western side of Lake Michigan for a very long time.",
+  "wrong": "Your clue was about the place where the Menominee and ten other tribes live. This is not it.",
+  "source": {
+   "name": "National Geographic Kids, Wisconsin",
+   "url": "https://kids.nationalgeographic.com/geography/states/article/wisconsin",
+   "quote": "\"Eleven Native American tribes still live in Wisconsin today.\" The page names the Menominee among the first peoples there.",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "canada"
+  ]
+ },
+ {
+  "id": "wisconsin-badger",
+  "place": "wisconsin",
+  "topic": "Animals and homes",
+  "std": "None. An extra he will enjoy",
+  "fact": "The badger is the state animal of Wisconsin.",
+  "short": "The badger is its state animal",
+  "clues": [
+   "They asked which place has the badger as its state animal.",
+   "They said people there were nicknamed Badgers, because miners once lived in holes in the hills.",
+   "They saw a badger on a state coat of arms, and they want to see where it is from."
+  ],
+  "help": "This state is in the Midwest, beside Lake Michigan. You may know it very well!",
+  "wrong": "Your clue was about the state with the badger as its animal. This is not it.",
+  "source": {
+   "name": "Wisconsin Blue Book, State symbols",
+   "url": "https://docs.legis.wisconsin.gov/misc/lrb/blue_book/2019_2020/160_state_symbols.pdf",
+   "quote": "\"Above the large shield appears a badger, the state animal, and above the badger appears the state motto, 'Forward.'\"",
+   "checked": "2026-12-31"
+  },
+  "also": [],
+  "animal": "badger"
+ }
+]

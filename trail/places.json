@@ -1,0 +1,362 @@
+[
+ {
+  "id": "egypt",
+  "name": "Egypt",
+  "city": "Cairo",
+  "x": 58.5,
+  "y": 33.7,
+  "lx": 56.5,
+  "ly": 27,
+  "art": "pyramids beside the desert",
+  "spots": [
+   {
+    "place": "Spice market",
+    "who": "Shopkeeper"
+   },
+   {
+    "place": "River dock",
+    "who": "Boat captain"
+   },
+   {
+    "place": "Station steps",
+    "who": "Guard"
+   }
+  ]
+ },
+ {
+  "id": "brazil",
+  "name": "Brazil",
+  "city": "Manaus",
+  "x": 35.3,
+  "y": 55.0,
+  "lx": 38,
+  "ly": 60,
+  "art": "a riverboat beside the rainforest",
+  "spots": [
+   {
+    "place": "Airfield",
+    "who": "Pilot"
+   },
+   {
+    "place": "Map shop",
+    "who": "Map seller"
+   },
+   {
+    "place": "River cafe",
+    "who": "Cook"
+   }
+  ]
+ },
+ {
+  "id": "australia",
+  "name": "Australia",
+  "city": "Sydney",
+  "x": 87.2,
+  "y": 64.4,
+  "lx": 87,
+  "ly": 72,
+  "art": "a harbor bridge and white sail-shaped roofs",
+  "spots": [
+   {
+    "place": "Harbor ferry",
+    "who": "Ferry worker"
+   },
+   {
+    "place": "Beach kiosk",
+    "who": "Lifeguard"
+   },
+   {
+    "place": "Train station",
+    "who": "Conductor"
+   }
+  ]
+ },
+ {
+  "id": "japan",
+  "name": "Japan",
+  "city": "Kyoto",
+  "x": 88.1,
+  "y": 28.4,
+  "lx": 93,
+  "ly": 35,
+  "art": "a red gate and a snowy mountain",
+  "spots": [
+   {
+    "place": "Noodle shop",
+    "who": "Cook"
+   },
+   {
+    "place": "Train platform",
+    "who": "Conductor"
+   },
+   {
+    "place": "Garden gate",
+    "who": "Gardener"
+   }
+  ]
+ },
+ {
+  "id": "kenya",
+  "name": "Kenya",
+  "city": "Nairobi",
+  "x": 60.5,
+  "y": 49.3,
+  "lx": 62,
+  "ly": 57,
+  "art": "flat-topped trees on the grassland",
+  "spots": [
+   {
+    "place": "Bus stop",
+    "who": "Driver"
+   },
+   {
+    "place": "Market stall",
+    "who": "Shopkeeper"
+   },
+   {
+    "place": "Park gate",
+    "who": "Ranger"
+   }
+  ]
+ },
+ {
+  "id": "mexico",
+  "name": "Mexico",
+  "city": "Mexico City",
+  "x": 21.7,
+  "y": 35.8,
+  "lx": 17,
+  "ly": 43,
+  "art": "colorful houses in front of a volcano",
+  "spots": [
+   {
+    "place": "Town square",
+    "who": "Musician"
+   },
+   {
+    "place": "Taco stand",
+    "who": "Cook"
+   },
+   {
+    "place": "Old library",
+    "who": "Librarian"
+   }
+  ]
+ },
+ {
+  "id": "canada",
+  "name": "Canada",
+  "city": "Ottawa",
+  "x": 20.8,
+  "y": 15.4,
+  "lx": 17,
+  "ly": 14,
+  "art": "a wooden cabin by a snowy lake",
+  "spots": [
+   {
+    "place": "Skating rink",
+    "who": "Skate renter"
+   },
+   {
+    "place": "Post office",
+    "who": "Mail carrier"
+   },
+   {
+    "place": "Canoe dock",
+    "who": "Guide"
+   }
+  ]
+ },
+ {
+  "id": "india",
+  "name": "India",
+  "city": "Agra",
+  "x": 71.9,
+  "y": 36.6,
+  "lx": 70,
+  "ly": 47,
+  "art": "a white dome and four towers",
+  "spots": [
+   {
+    "place": "Tea stall",
+    "who": "Tea seller"
+   },
+   {
+    "place": "Train station",
+    "who": "Porter"
+   },
+   {
+    "place": "Flower market",
+    "who": "Flower seller"
+   }
+  ]
+ },
+ {
+  "id": "madagascar",
+  "name": "Madagascar",
+  "city": "Antananarivo",
+  "x": 63.0,
+  "y": 60.9,
+  "lx": 68,
+  "ly": 68,
+  "art": "baobab trees at sunset",
+  "spots": [
+   {
+    "place": "Rice market",
+    "who": "Farmer"
+   },
+   {
+    "place": "Forest path",
+    "who": "Guide"
+   },
+   {
+    "place": "Bus station",
+    "who": "Driver"
+   }
+  ]
+ },
+ {
+  "id": "antarctica",
+  "name": "Antarctica",
+  "city": "the South Pole Station",
+  "x": 55.6,
+  "y": 96.3,
+  "lx": 50,
+  "ly": 90,
+  "art": "a research station on the ice",
+  "spots": [
+   {
+    "place": "Radio hut",
+    "who": "Radio operator"
+   },
+   {
+    "place": "Snow garage",
+    "who": "Mechanic"
+   },
+   {
+    "place": "Science lab",
+    "who": "Scientist"
+   }
+  ]
+ },
+ {
+  "id": "peru",
+  "name": "Peru",
+  "city": "Cusco",
+  "x": 29.2,
+  "y": 55.6,
+  "lx": 23,
+  "ly": 62,
+  "art": "stone walls high in green mountains",
+  "spots": [
+   {
+    "place": "Weaving shop",
+    "who": "Weaver"
+   },
+   {
+    "place": "Mountain trail",
+    "who": "Llama driver"
+   },
+   {
+    "place": "Train station",
+    "who": "Ticket seller"
+   }
+  ]
+ },
+ {
+  "id": "nepal",
+  "name": "Nepal",
+  "city": "Kathmandu",
+  "x": 73.3,
+  "y": 33.0,
+  "lx": 67,
+  "ly": 31,
+  "art": "tall snowy mountains and prayer flags",
+  "spots": [
+   {
+    "place": "Climbing shop",
+    "who": "Shopkeeper"
+   },
+   {
+    "place": "Tea house",
+    "who": "Cook"
+   },
+   {
+    "place": "Airstrip",
+    "who": "Pilot"
+   }
+  ]
+ },
+ {
+  "id": "iceland",
+  "name": "Iceland",
+  "city": "Reykjavik",
+  "x": 44.7,
+  "y": 11.2,
+  "lx": 44.7,
+  "ly": 20,
+  "art": "colorful houses below a smoking volcano",
+  "spots": [
+   {
+    "place": "Hot spring",
+    "who": "Swimmer"
+   },
+   {
+    "place": "Fish market",
+    "who": "Fisher"
+   },
+   {
+    "place": "Harbor",
+    "who": "Sailor"
+   }
+  ]
+ },
+ {
+  "id": "china",
+  "name": "China",
+  "city": "Beijing",
+  "x": 78.9,
+  "y": 29.0,
+  "lx": 80,
+  "ly": 19,
+  "art": "a long stone wall over green hills",
+  "spots": [
+   {
+    "place": "Kite shop",
+    "who": "Kite maker"
+   },
+   {
+    "place": "Night market",
+    "who": "Cook"
+   },
+   {
+    "place": "Bicycle stand",
+    "who": "Bike mechanic"
+   }
+  ]
+ },
+ {
+  "id": "wisconsin",
+  "name": "Wisconsin",
+  "city": "Madison",
+  "x": 25.0,
+  "y": 23.3,
+  "lx": 32,
+  "ly": 29,
+  "art": "a red barn and cows beside a lake",
+  "spots": [
+   {
+    "place": "Cheese shop",
+    "who": "Cheesemaker"
+   },
+   {
+    "place": "Farm stand",
+    "who": "Farmer"
+   },
+   {
+    "place": "Lake pier",
+    "who": "Fisher"
+   }
+  ]
+ }
+]

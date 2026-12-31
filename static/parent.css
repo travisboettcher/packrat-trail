@@ -1,0 +1,24 @@
+body { font-size: 16px }
+main h1 { font: 700 24px/1.2 Andika, sans-serif }
+main h2 { font: 700 19px/1.25 Andika, sans-serif }
+main { padding: 16px 24px }
+.bar { max-width: 1318px; margin: 0 auto 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px }
+.bar .row:last-child { margin-left: auto }
+.list { max-height: calc(100vh - 210px); min-height: 320px; overflow: auto; background: #fff; border-radius: 14px }
+table { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 560px }
+th, td { border-bottom: 1px solid var(--line); padding: 8px 12px; text-align: left; vertical-align: middle }
+thead th { position: sticky; top: 0; background: #DCE8EE; z-index: 1 }
+tbody th { font-weight: 400; padding: 0 }
+tbody th button { border: 0; background: none; text-align: left; width: 100%; min-height: 44px; padding: 8px 12px; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #9DB4C0 }
+tr.on > * { background: var(--cream) }
+.state { font-weight: 700; white-space: nowrap }
+.Stuck, .changed { color: var(--red) } .Growing, .proposed { color: #7A5200 } .Known, .approved { color: var(--green) } .New, .out { color: var(--quiet) }
+.detail { position: sticky; top: 12px; align-self: flex-start; max-height: calc(100vh - 30px); overflow: auto }
+.detail p { margin: 0 0 10px }
+.detail ul { margin: 2px 0 10px; padding-left: 20px }
+.detail blockquote { margin: 4px 0 10px; border-left: 0; background: var(--sky); border-radius: 10px; padding: 8px 12px }
+.actions { position: sticky; bottom: -14px; background: #fff; padding: 10px 0 14px; margin-bottom: -14px; display: flex; flex-wrap: wrap; gap: 8px }
+.tip { background: var(--cream); border-radius: 10px; padding: 8px 12px }
+details { max-width: 1318px; margin: 16px auto 0 }
+summary { cursor: pointer; min-height: 32px }
+@media (max-width: 700px) { main { padding: 12px } .list { max-height: 46vh; min-height: 200px } .detail { position: static; max-height: none } }

@@ -1,0 +1,625 @@
+[
+ {
+  "id": "redpanda",
+  "name": "Ruby Panda",
+  "kind": "Red panda",
+  "short": "Red panda",
+  "home": "the Himalayas and other high mountains",
+  "cover": "thick fur",
+  "food": "mostly bamboo",
+  "known": "a long, bushy tail that helps it balance in trees",
+  "clues": {
+   "cover": [
+    "it has thick fur",
+    "I found some thick, soft fur on the door."
+   ],
+   "food": [
+    "it ate all the bamboo",
+    "It ate every bit of bamboo in my garden!"
+   ],
+   "known": [
+    "it balanced in a tree with a long, bushy tail",
+    "It ran along a thin branch and used its long, bushy tail to balance."
+   ]
+  },
+  "moves": [
+   "Ear Radar",
+   "Fluff Shield",
+   "Balance Strike"
+  ],
+  "real": [
+   "big, pointed ears",
+   "a dense, woolly undercoat",
+   "a long, bushy tail that helps it balance in trees"
+  ],
+  "habitat": "mountain",
+  "need": "cool, high forest with trees to climb",
+  "room": 6,
+  "sources": [
+   {
+    "name": "Smithsonian's National Zoo, Red panda",
+    "url": "https://nationalzoo.si.edu/animals/red-panda",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"Bamboo constitutes about 95% of the red panda's diet.\"",
+   "\"Long, bushy tails help these arboreal animals maintain balance and protect them from harsh cold and winds.\"",
+   "\"Red pandas have a soft, dense woolly undercoat covered by long, coarse guard hairs.\""
+  ],
+  "ask": "Which mountains do red pandas live in?"
+ },
+ {
+  "id": "lemur",
+  "name": "Lenny Lemur",
+  "kind": "Ring-tailed lemur",
+  "short": "Lemur",
+  "home": "Madagascar",
+  "cover": "thick fur",
+  "food": "fruit and more, most of all from the tamarind tree",
+  "known": "black and white rings on its tail",
+  "clues": {
+   "cover": [
+    "it has thick fur",
+    "I found some thick fur on the door."
+   ],
+   "food": [
+    "it asked for tamarind fruit",
+    "It would not touch my soup. It asked for tamarind fruit."
+   ],
+   "known": [
+    "its tail has black and white rings",
+    "It was dark, but I saw black and white rings on its tail."
+   ]
+  },
+  "moves": [
+   "Mask Stare",
+   "Thick Coat",
+   "Stink Swirl"
+  ],
+  "real": [
+   "a white face with black around the eyes",
+   "thick, dense fur",
+   "a ringed tail it rubs with scent for stink battles"
+  ],
+  "habitat": "brush",
+  "need": "warm, scrubby woods",
+  "room": 6,
+  "sources": [
+   {
+    "name": "Animal Diversity Web, Ring-tailed lemur",
+    "url": "https://animaldiversity.org/accounts/Lemur_catta/",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"The tail has thick, well defined, black and white rings from stem to tip.\"",
+   "\"The most important food source in the fruit from the Tamarind tree.\"",
+   "They \"engage in 'stink battles' with one another, where secretions from scent glands are rubbed onto the tail\"."
+  ],
+  "ask": "Where do wild ring-tailed lemurs live?"
+ },
+ {
+  "id": "penguin",
+  "name": "Penny Penguin",
+  "kind": "Emperor penguin",
+  "short": "Penguin",
+  "home": "Antarctica",
+  "cover": "feathers",
+  "food": "fish, krill and squid",
+  "known": "diving deeper than 1,640 feet",
+  "clues": {
+   "cover": [
+    "it has feathers",
+    "I found a small, thick feather on the door."
+   ],
+   "food": [
+    "it ate fish and squid",
+    "It finished all my fish and squid, then asked for more."
+   ],
+   "known": [
+    "it can dive deeper than 1,640 feet",
+    "It jumped off my boat and dived straight down, more than 1,600 feet!"
+   ]
+  },
+  "moves": [
+   "Deep Dive",
+   "Cold Guard",
+   "Flipper Spin"
+  ],
+  "real": [
+   "it holds its breath for 20 minutes on deep dives",
+   "dense feathers and fat that keep out the cold",
+   "flippers instead of a long tail"
+  ],
+  "habitat": "ice",
+  "need": "ice and freezing cold",
+  "room": 8,
+  "sources": [
+   {
+    "name": "Woods Hole Oceanographic Institution, Emperor penguin",
+    "url": "https://www.whoi.edu/?p=586637",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "Penguins \"hold their breath for 20 minutes while diving over 500 meters (1,640 feet).\"",
+   "They hunt \"in pursuit of fish, crustaceans and squid.\"",
+   "\"dense, downy feathers and thick layers of fat insulate them\""
+  ],
+  "ask": "Where do emperor penguins live?"
+ },
+ {
+  "id": "anteater",
+  "name": "Anton Eater",
+  "kind": "Giant anteater",
+  "short": "Anteater",
+  "home": "Central and South America",
+  "cover": "fur",
+  "food": "ants and termites",
+  "known": "a tongue 2 feet long and no teeth",
+  "clues": {
+   "cover": [
+    "it has fur",
+    "It was too dark to see much. I found some long fur on the door."
+   ],
+   "food": [
+    "it asked for ants",
+    "It pushed away my fish and asked for ants."
+   ],
+   "known": [
+    "it has no teeth and a tongue 2 feet long",
+    "It had no teeth at all, and its tongue was about 2 feet long!"
+   ]
+  },
+  "moves": [
+   "Tongue Whip",
+   "Claw Quake",
+   "Shaggy Sweep"
+  ],
+  "real": [
+   "a 2-foot tongue for slurping up ants",
+   "strong claws for opening ant nests",
+   "a big, bushy tail"
+  ],
+  "habitat": "grass",
+  "need": "ants to dig for and open, warm land",
+  "room": 12,
+  "sources": [
+   {
+    "name": "Smithsonian's National Zoo, Giant anteater",
+    "url": "https://nationalzoo.si.edu/animals/giant-anteater",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"Giant anteaters have a long, distinctive snout with a 2-foot-long tongue and no teeth.\"",
+   "\"Anteaters feed almost exclusively on ants and termites\"",
+   "\"Their front legs are white, and they have a bushy tail.\""
+  ],
+  "ask": "Which part of the world do giant anteaters live in?"
+ },
+ {
+  "id": "axolotl",
+  "name": "Axel Axolotl",
+  "kind": "Axolotl",
+  "short": "Axolotl",
+  "home": "lakes near Mexico City",
+  "cover": "bare, wet skin",
+  "food": "worms, insects and small fish",
+  "known": "feathery gills and legs that grow back",
+  "clues": {
+   "cover": [
+    "it has bare, wet skin",
+    "There was no fur and no feather, just a wet handprint."
+   ],
+   "food": [
+    "it asked for worms",
+    "It said no thank you to cake and asked for worms."
+   ],
+   "known": [
+    "it has feathery gills",
+    "It had feathery gills on both sides of its head!"
+   ]
+  },
+  "moves": [
+   "Gill Glow",
+   "Skin Breath",
+   "Tail Surge"
+  ],
+  "real": [
+   "feathery gills that it keeps all its life",
+   "it can grow back a lost leg in a few weeks",
+   "a long tail for swimming"
+  ],
+  "habitat": "lake",
+  "need": "fresh water all around it",
+  "room": 4,
+  "sources": [
+   {
+    "name": "San Diego Zoo Wildlife Explorers, Axolotl",
+    "url": "https://sdzwildlifeexplorers.org/animals/axolotl",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"Most salamanders lose their gills as they grow up. But not an axolotl. It keeps its feathery gills.\"",
+   "\"These large salamanders eat worms, mollusks, crustaceans, insects, tadpoles, and even small fish.\"",
+   "\"If it loses a leg, an axolotl regrows a new one in a just a few weeks.\""
+  ],
+  "ask": "Which country do wild axolotls come from?"
+ },
+ {
+  "id": "platypus",
+  "name": "Patty Platypus",
+  "kind": "Platypus",
+  "short": "Platypus",
+  "home": "eastern and southern Australia",
+  "cover": "waterproof fur",
+  "food": "shrimp, worms and insect larvae",
+  "known": "a soft bill like a duck's, and it lays eggs",
+  "clues": {
+   "cover": [
+    "it has waterproof fur",
+    "The fur I found was dry, even though it swam here."
+   ],
+   "food": [
+    "it ate worms and shrimp",
+    "It dug up worms and shrimp from the stream for lunch."
+   ],
+   "known": [
+    "it has a soft, duck-like bill",
+    "It had fur like an otter, but a soft bill like a duck's!"
+   ]
+  },
+  "moves": [
+   "Bill Sense",
+   "Splash Guard",
+   "Power Pack"
+  ],
+  "real": [
+   "a soft, bendy bill, not hard like a duck's",
+   "waterproof fur that holds a layer of warm air",
+   "a plump tail that stores fat for energy"
+  ],
+  "habitat": "lake",
+  "need": "fresh water to swim and hunt in",
+  "room": 4,
+  "sources": [
+   {
+    "name": "San Diego Zoo, Platypus",
+    "url": "https://animals.sandiegozoo.org/animals/platypus",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"Its signature 'duck bill' is actually soft and pliable, not hard like a duck's bill at all.\"",
+   "\"Platypus fur is waterproof and traps an insulating layer of air\"",
+   "\"Its plump tail serves as a stabilizer during swimming and stores extra fat for energy.\"",
+   "The page says they eat insect larvae, shrimp, crayfish and worms."
+  ],
+  "ask": "Which country do wild platypuses live in?"
+ },
+ {
+  "id": "badger",
+  "name": "Brock Badger",
+  "kind": "American badger",
+  "short": "Badger",
+  "home": "North America, including Wisconsin",
+  "cover": "fur",
+  "food": "mostly small animals that live in burrows",
+  "known": "digging fast with long, strong claws",
+  "clues": {
+   "cover": [
+    "it has fur",
+    "I found some rough fur on the door."
+   ],
+   "food": [
+    "it hunts small animals in burrows",
+    "It asked if any mice or gophers live under my floor."
+   ],
+   "known": [
+    "it digs very fast with long claws",
+    "It dug right through my garden with long, strong claws. It was gone in a flash!"
+   ]
+  },
+  "moves": [
+   "Stripe Flash",
+   "Claw Drill",
+   "Stub Stomp"
+  ],
+  "real": [
+   "bright white stripes on its head",
+   "long, strong claws for digging",
+   "a short tail, only 4 to 6 inches long"
+  ],
+  "habitat": "grass",
+  "need": "open land with soft soil to dig in",
+  "room": 6,
+  "sources": [
+   {
+    "name": "Wisconsin DNR, Badger",
+    "url": "https://dnr.wisconsin.gov/topic/WildlifeHabitat/orphan/Badger",
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "Henry Vilas Zoo, American badger",
+    "url": "https://www.henryvilaszoo.gov/animal/american-badger",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "Badgers \"use their strong, long claws to dig up and eat small burrowing mammals.\"",
+   "They are \"easily recognized by the distinctive white stripes on its head.\"",
+   "The zoo page says badgers tunnel after prey with amazing speed, and gives a tail length of 4 to 6 inches."
+  ],
+  "ask": "Which state has the badger as its state animal?"
+ },
+ {
+  "id": "fennec",
+  "name": "Fiona Fennec",
+  "kind": "Fennec fox",
+  "short": "Fennec fox",
+  "home": "the deserts of North Africa",
+  "cover": "long, soft fur",
+  "food": "insects and small rodents",
+  "known": "huge ears, 4 to 6 inches long",
+  "clues": {
+   "cover": [
+    "it has long, soft fur",
+    "I found some long, soft fur the color of sand."
+   ],
+   "food": [
+    "it eats grasshoppers",
+    "It chased the grasshoppers out of my shop and ate them."
+   ],
+   "known": [
+    "its ears are 4 to 6 inches long",
+    "Its ears were huge, as long as my hand. It heard me coming!"
+   ]
+  },
+  "moves": [
+   "Ear Echo",
+   "Sand Step",
+   "Tail Flick"
+  ],
+  "real": [
+   "huge ears that help it hunt at night",
+   "furry feet that grip the hot sand",
+   "a tail up to 12 inches long"
+  ],
+  "habitat": "desert",
+  "need": "hot, dry sand to dig burrows in",
+  "room": 6,
+  "sources": [
+   {
+    "name": "Smithsonian's National Zoo, Fennec fox",
+    "url": "https://www.nationalzoo.si.edu/animals/fennec-fox",
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "San Diego Zoo, Fennec fox",
+    "url": "https://animals.sandiegozoo.org/animals/fennec-fox",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"They have extraordinarily large ears, which help them hunt at night.\"",
+   "\"In the wild, fennec foxes eat insects—particularly grasshoppers and locusts—as well as small rodents.\"",
+   "\"Heavily furred paws provide traction when running in the sand.\"",
+   "San Diego Zoo: ears \"reaching 4 to 6 inches in length\"; \"Tail length: up to 12 inches (30.5 centimeters).\""
+  ],
+  "ask": "Which part of Africa do fennec foxes live in?"
+ },
+ {
+  "id": "macaque",
+  "name": "Mika Macaque",
+  "kind": "Japanese macaque",
+  "short": "Macaque",
+  "home": "the islands of Japan",
+  "cover": "very thick fur",
+  "food": "mostly plants, with some insects, eggs and crabs",
+  "known": "soaking in hot springs",
+  "clues": {
+   "cover": [
+    "it has very thick fur",
+    "I found some very thick, brown-gray fur on the door."
+   ],
+   "food": [
+    "it eats many kinds of plants",
+    "It tasted every plant in my garden, more than I can count."
+   ],
+   "known": [
+    "it likes to soak in hot springs",
+    "It sat in my hot spring all afternoon with its eyes closed."
+   ]
+  },
+  "moves": [
+   "Red Glare",
+   "Snow Coat",
+   "Stump Bump"
+  ],
+  "real": [
+   "a pinkish red face",
+   "very thick fur that keeps it warm all winter",
+   "a short, stumpy tail"
+  ],
+  "habitat": "mountain",
+  "need": "cool mountain forest",
+  "room": 8,
+  "sources": [
+   {
+    "name": "Animal Diversity Web, Japanese macaque",
+    "url": "https://animaldiversity.org/accounts/Macaca_fuscata",
+    "checked": "2026-12-31"
+   },
+   {
+    "name": "New England Primate Conservancy, Japanese macaque",
+    "url": "https://neprimateconservancy.org/japanese-macaque/",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"They have a short stumpy tail.\" \"They have a colorful face and posterior end that are pinkish red in color.\"",
+   "\"Their fur is very thick, which, because they do not hibernate, helps them stay warm during harsh winters.\"",
+   "\"Plant-based foods from over 213 species make up the bulk of their diet.\"",
+   "They \"routinely soak themselves in geothermal springs heated by nearby volcanoes.\""
+  ],
+  "ask": "Which country do snow monkeys live in?"
+ },
+ {
+  "id": "giantpanda",
+  "name": "Bam Boo",
+  "kind": "Giant panda",
+  "short": "Giant panda",
+  "home": "the mountains of China",
+  "cover": "thick, woolly, black and white fur",
+  "food": "70 to 100 pounds of bamboo a day",
+  "known": "eating for 10 to 16 hours a day",
+  "clues": {
+   "cover": [
+    "its fur is black and white",
+    "I found some black fur, and some white fur too."
+   ],
+   "food": [
+    "it ate about 80 pounds of bamboo",
+    "It ate about 80 pounds of bamboo in one day!"
+   ],
+   "known": [
+    "it eats for 10 to 16 hours a day",
+    "It started eating at breakfast and did not stop until bedtime."
+   ]
+  },
+  "moves": [
+   "Jaw Crunch",
+   "Wrist Grip",
+   "Stub Bounce"
+  ],
+  "real": [
+   "strong jaws that crush bamboo",
+   "a wrist bone that works like a thumb",
+   "a tail that is just a stub"
+  ],
+  "habitat": "mountain",
+  "need": "cool, high forest with bamboo",
+  "room": 12,
+  "sources": [
+   {
+    "name": "Smithsonian's National Zoo, Giant panda",
+    "url": "https://nationalzoo.si.edu/node/6809",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"a panda needs to consume a comparatively large amount of food — from 70 to 100 pounds of bamboo each day\"",
+   "\"a panda must spend 10 to 16 hours a day foraging and eating.\"",
+   "\"Giant pandas have large molar teeth and strong jaw muscles for crushing tough bamboo.\"",
+   "\"The panda's thick, wooly coat keeps it warm in the cool forests of its habitat.\"",
+   "\"Their tails are stubs and therefore cannot flag signals to other giant pandas.\""
+  ],
+  "ask": "Which country do wild giant pandas live in?"
+ },
+ {
+  "id": "beaver",
+  "name": "Billie Beaver",
+  "kind": "North American beaver",
+  "short": "Beaver",
+  "home": "rivers and ponds across most of North America",
+  "cover": "waterproof fur",
+  "food": "leaves, woody stems and water plants",
+  "known": "building dams that make ponds",
+  "clues": {
+   "cover": [
+    "it has waterproof fur",
+    "I found wet fur, but the water rolled right off it."
+   ],
+   "food": [
+    "it chewed up woody stems",
+    "It chewed the legs off my wooden chair!"
+   ],
+   "known": [
+    "it built a dam",
+    "It dammed up my stream with sticks, and now I have a pond."
+   ]
+  },
+  "moves": [
+   "Tooth Chop",
+   "Dam Slam",
+   "Rudder Whack"
+  ],
+  "real": [
+   "long, orange front teeth",
+   "webbed back feet for swimming",
+   "a tail that steers like a rudder"
+  ],
+  "habitat": "lake",
+  "need": "fresh water with trees close by",
+  "room": 6,
+  "sources": [
+   {
+    "name": "Smithsonian's National Zoo, Beaver",
+    "url": "https://nationalzoo.si.edu/node/6828",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"Beavers have long, orange, visible front teeth, called incisors.\"",
+   "\"Beavers are herbivores, eating leaves, woody stems and aquatic plants.\"",
+   "\"The tail is used as a rudder in swimming, as a balance prop while working on land\"",
+   "\"Dams reduce stream erosion by forming slow-moving ponds.\"",
+   "\"Their larger hind feet are webbed for swimming\""
+  ],
+  "ask": "Which country has the beaver as its symbol?"
+ },
+ {
+  "id": "puffin",
+  "name": "Percy Puffin",
+  "kind": "Atlantic puffin",
+  "short": "Puffin",
+  "home": "the north Atlantic, most of all Iceland",
+  "cover": "feathers",
+  "food": "small fish, such as herring",
+  "known": "a colorful beak that turns gray in winter",
+  "clues": {
+   "cover": [
+    "it has feathers",
+    "I found a black feather and a white feather on the door."
+   ],
+   "food": [
+    "it ate herring",
+    "It carried away my herring, a whole beak full."
+   ],
+   "known": [
+    "it has a bright, colorful beak",
+    "It had the most colorful beak I have ever seen, orange and all!"
+   ]
+  },
+  "moves": [
+   "Beak Blaze",
+   "Plunge Dive",
+   "Wing Whirr"
+  ],
+  "real": [
+   "a colorful beak that turns gray in winter",
+   "dives as deep as 200 feet",
+   "wings that flap up to 400 times a minute"
+  ],
+  "habitat": "ice",
+  "need": "a cold shore beside the sea",
+  "room": 4,
+  "sources": [
+   {
+    "name": "National Geographic, Atlantic puffin",
+    "url": "https://www.nationalgeographic.com/animals/birds/facts/atlantic-puffin",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "The beak \"fades to a drab gray during the winter and blooms with color again in the spring.\"",
+   "\"Puffins typically hunt small fish like herring or sand eels.\"",
+   "They \"can dive to depths of 200 feet\".",
+   "\"By flapping their wings up to 400 times per minute they can reach speeds of 55 miles an hour.\""
+  ],
+  "ask": "Which country do most Atlantic puffins nest in?"
+ }
+]
