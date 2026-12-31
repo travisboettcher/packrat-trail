@@ -80,7 +80,7 @@ The rules live on the server (`trail/`): `expedition.py` builds a trail from wha
 and `game.py` ties them together. The pages are plain ES modules in `static/` with [htm and Preact](static/vendor/LICENSES.txt) checked in,
 so there is no build step. Nothing loads from outside, and there are no analytics.
 
-To release, push a tag such as `1.2.0`; CI tests it and publishes `ghcr.io/travisboettcher/packrat-trail:1.2.0`.
+To release, change `VERSION` on `main`, for example to `1.2.0`. CI tests it and publishes `ghcr.io/travisboettcher/packrat-trail:1.2.0`.
 
 ## Credits
 
