@@ -69,7 +69,7 @@ class Pen(BaseModel):
     y: Square
     w: Annotated[int, Field(ge=1, le=zoo.COLS)]
     h: Annotated[int, Field(ge=1, le=zoo.ROWS)]
-    t: Literal["ice", "mountain", "brush", "grass", "desert", "lake"]
+    t: Literal["ice", "mountain", "brush", "grass", "desert", "lake", "jungle"]
     who: str | None = None
 
 

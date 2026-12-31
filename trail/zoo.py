@@ -5,7 +5,7 @@ from collections import deque
 
 COLS, ROWS, GATE = 20, 10, (9, 9)
 POND = [(15, 1, 4, 2), (16, 3, 2, 1)]
-HABITATS = {"ice": 2, "mountain": 1, "brush": 1, "grass": 1, "desert": 1, "lake": 2}  # coins a square
+HABITATS = {"ice": 2, "mountain": 1, "brush": 1, "grass": 1, "desert": 1, "lake": 2, "jungle": 1}  # coins a square
 BUILDINGS = {"food": (12, 2), "shop": (16, 2), "wc": (10, 2), "tree": (2, 1)}  # coins, squares wide
 START = {
     "pens": [{"x": 4, "y": 2, "w": 4, "h": 3, "t": "mountain", "who": "redpanda"}],

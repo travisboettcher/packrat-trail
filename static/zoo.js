@@ -4,7 +4,7 @@ import { animalPic, pic } from './creatures.js';
 
 const COLS = 20, ROWS = 10, GATE = [9, 9];
 const POND = [{ x: 15, y: 1, w: 4, h: 2 }, { x: 16, y: 3, w: 2, h: 1 }];
-const HAB = { ice: ['Ice shore', 2], mountain: ['Mountain forest', 1], brush: ['Dry brush', 1], grass: ['Grassland', 1], desert: ['Desert', 1], lake: ['Freshwater lake', 2] };
+const HAB = { ice: ['Ice shore', 2], mountain: ['Mountain forest', 1], brush: ['Dry brush', 1], grass: ['Grassland', 1], desert: ['Desert', 1], lake: ['Freshwater lake', 2], jungle: ['Rainforest', 1] };
 const BLD = { food: ['Snack stand', 12, 2, 'Families buy lunch'], shop: ['Gift shop', 16, 2, 'Families buy toys'], wc: ['Restrooms', 10, 2, 'Families stay longer'], tree: ['Shade tree', 2, 1, 'Three bring a family'] };
 const TOOLS = [['habitat', 'Habitats', 'ice', 'Click one corner on the map, then the opposite corner. Bigger costs more.'], ['animal', 'Animals', null, 'Pick who is moving, then click their habitat.'], ['path', 'Paths', null, 'Click or drag on the map. Families can only go where paths go. 1 coin a square.'], ['build', 'Buildings', 'food', 'Pick one, then click a clear spot beside a path.'], ['remove', 'Remove', null, 'Click anything to take it away. You always get your coins back.']];
 

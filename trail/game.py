@@ -6,12 +6,12 @@ from collections.abc import Callable
 from datetime import date, datetime
 
 from trail import expedition, srs, zoo
-from trail.content import ANIMALS, FACTS, HELPS, PLACES, POWERS, STARTERS, fingerprint, item
+from trail.content import ANIMALS, FACTS, HELPS, PLACES, POWERS, STARTERS, also_true, fingerprint, item
 from trail.store import Store
 
-HATCH, FIND, DAYS_PER_TRIP = 15, 30, 2  # coins, coins, opening days
-EVOLVE = {2: 40, 3: 120}  # stage: the experience a creature needs to reach it
-XP_TRIP, XP_CLUE = 10, 5  # for finishing an expedition, and for each clue known without help
+HATCH, FIND, FIND_GRAND, DAYS_PER_TRIP = 15, 30, 60, 2  # coins, coins, coins, opening days
+EVOLVE = {2: 40, 3: 120, 4: 300}  # stage: the experience a creature needs to reach it
+XP_TRIP, XP_GRAND, XP_CLUE = 10, 20, 5  # for finishing an expedition or a grand one, and for each clue known without help
 MAX_CREATURES = 60
 SLOTS = ("head", "body", "tail")
 NEED_PLACES, NEED_ANIMALS = 5, 6
@@ -95,6 +95,8 @@ class Game:
             card = {k: a[k] for k in ("id", "kind", "short", "habitat", "need", "room", "moves")}
             card["found"] = a["id"] in state["found"]
             told = a["id"] in animals
+            if not told and not card["found"]:  # nobody has checked it, so it can't turn up yet
+                continue
             card.update({"usable": told and card["found"], "home": a["home"] if told and card["found"] else "",
                          "food": a["food"] if told and card["found"] else "", "real": a["real"] if told else ["", "", ""]})  # fmt: skip
             cards.append(card)
@@ -103,8 +105,19 @@ class Game:
             "powers": self.powers(state), "power_places": {p: PLACES[w]["name"] for p, w in POWERS.items() if w},
             "partner": state["partner"], "creatures": [{**c, "next": EVOLVE.get(c["stage"] + 1)} for c in state["creatures"]],
             "zoo": {**state["zoo"], "price": state["price"], "days": state["days"], "day": state["day"]},
-            "expedition": self._trip_view(state["expedition"]),
+            "places": self._passport(state, progress), "expedition": self._trip_view(state),
         }  # fmt: skip
+
+    def _passport(self, state: dict, progress: dict[str, dict]) -> dict:
+        """The places explored so far, and for each the facts that have been used rightly there. Only counts what can turn up."""
+        facts, _ = self.approved()
+        open_places = {p for p in PLACES if sum(FACTS[f]["place"] == p for f in facts) >= 2} | set(state["visited"])
+        seen = []
+        for p in state["visited"]:
+            mine = [f for f in FACTS if f in facts and FACTS[f]["place"] == p]
+            known = [FACTS[f]["fact"] for f in mine if (progress.get(f) or srs.new())["right"]]
+            seen.append({**{k: PLACES[p][k] for k in ("id", "name", "city", "art")}, "facts": known, "of": len(mine)})
+        return {"seen": seen, "of": len(open_places)}
 
     def _train(self, state: dict, trip: dict) -> dict | None:
         """The partner who came along gains experience, and evolves when it has enough: one stage at most each expedition."""
@@ -112,10 +125,11 @@ class Game:
         if not partner:
             return None
         knew = sum(result == "right" for result in trip["answers"].values())
-        partner["xp"] += XP_TRIP + XP_CLUE * knew
+        base = XP_GRAND if trip.get("grand") else XP_TRIP
+        partner["xp"] += base + XP_CLUE * knew
         evolved = partner["xp"] >= EVOLVE.get(partner["stage"] + 1, float("inf"))
         partner["stage"] += evolved
-        return {"id": partner["id"], "xp": XP_TRIP + XP_CLUE * knew, "knew": knew, "evolved": evolved}
+        return {"id": partner["id"], "xp": base + XP_CLUE * knew, "base": base, "knew": knew, "evolved": evolved}
 
     # Expeditions
 
@@ -217,14 +231,16 @@ class Game:
         def change(state):
             trip = self._trip(state)
             partner = next((c for c in state["creatures"] if c["id"] == state["partner"]), None)
-            if not partner or trip["ability_used"]:
+            if not partner or trip["ability_used"] >= partner["stage"]:
                 raise NotNow("Your partner is resting.")
-            trip["ability_used"] = True
             helps = HELPS[partner["power"]]
+            if helps == "fly" and trip["fast_flight"]:
+                raise NotNow("Your next flight is already a fast one.")
+            trip["ability_used"] += 1
             if helps == "time":
                 trip["hours"] += 2
             elif helps == "look":
-                trip["free_looks"] = 2
+                trip["free_looks"] += 2
             else:
                 trip["fast_flight"] = True
 
@@ -248,12 +264,13 @@ class Game:
             if is_new:
                 state["found"].append(animal)
             state["visited"] = [*dict.fromkeys([*state["visited"], *(s["place"] for s in trip["stops"])])]
-            state["coins"] += FIND + bonus
+            find = FIND_GRAND if trip.get("grand") else FIND
+            state["coins"] += find + bonus
             state["days"] += DAYS_PER_TRIP
             state["trips"] += 1
             state["last"] = [s["place"] for s in trip["stops"][1:]]
             grew = self._train(state, trip)
-            trip["won"] = {"is_new": is_new, "coins": FIND + bonus, "bonus": bonus, "days": DAYS_PER_TRIP, "grew": grew,
+            trip["won"] = {"is_new": is_new, "coins": find + bonus, "find": find, "bonus": bonus, "days": DAYS_PER_TRIP, "grew": grew,
                            "powers": [p for p in self.powers(state) if p not in powers], "facts": self._used(trip)}  # fmt: skip
 
         return self._act(change)
@@ -266,7 +283,8 @@ class Game:
             out.append({"fact": FACTS[fact]["fact"], "result": result, "days": days})
         return out
 
-    def _trip_view(self, trip: dict | None) -> dict | None:
+    def _trip_view(self, state: dict) -> dict | None:
+        trip = state["expedition"]
         if not trip:
             return None
         here = trip["stops"][trip["stop"]]
@@ -282,10 +300,11 @@ class Game:
                 a = ANIMALS[trip["culprit"]]
                 evidence.insert(0, f"it comes from {a['home']}" if look["trait"] == "home" else a["clues"][look["trait"]][0])
         facts = self._seen_facts(trip)
+        partner = next((c for c in state["creatures"] if c["id"] == state["partner"]), None)
         view = {
             "number": trip["number"], "treasure": trip["treasure"], "started": trip["started"], "hours": trip["hours"], "stop": trip["stop"],
             "stops": len(trip["stops"]), "end": end, "place": {k: place[k] for k in ("id", "name", "city", "art")}, "looks": looks, "notes": notes,
-            "evidence": evidence, "free_looks": trip["free_looks"], "fast_flight": trip["fast_flight"], "ability_used": trip["ability_used"],
+            "evidence": evidence, "free_looks": trip["free_looks"], "fast_flight": trip["fast_flight"], "helps_left": max(0, partner["stage"] - trip["ability_used"]) if partner else 0, "grand": trip.get("grand", False),
             "message": trip["message"], "crossed": trip["crossed"], "won": None, "miss": None,
             "pins": [{k: PLACES[p][k] for k in ("id", "name", "x", "y", "lx", "ly")} for p in here["pins"]],
             "proofs": [{"id": f, "short": FACTS[f]["short"], "help": FACTS[f]["help"] if f in trip["helped"] else None} for f in facts],
@@ -355,7 +374,7 @@ class Game:
             if state["days"] < 1:
                 raise NotNow("Finish an expedition to open again.")
             names = {a: f"the {ANIMALS[a]['kind'][0].lower()}{ANIMALS[a]['kind'][1:]}" for a in state["found"]}
-            names = {a: re.sub(r"\bamerican\b|\batlantic\b|\bjapanese\b|\bnorth\b", lambda m: m[0].title(), n) for a, n in names.items()}
+            names = {a: re.sub(r"\b(american|atlantic|japanese|african|bengal|bactrian|galápagos|komodo|north)\b", lambda m: m[0].title(), n) for a, n in names.items()}
             names |= {f"m{c['id']}": c["name"] for c in state["creatures"]}
             report = zoo.open_day(state["zoo"], state["price"], names, {f"m{c['id']}": c["stage"] for c in state["creatures"]})
             state["days"] -= 1
@@ -384,7 +403,7 @@ class Game:
         for f in FACTS.values():
             p = progress.get(f["id"]) or srs.new()
             label = srs.label(p)
-            facts.append({**f, "ref": f["id"], "place": PLACES[f["place"]]["name"], "also": [PLACES[a]["name"] for a in f["also"]],
+            facts.append({**f, "ref": f["id"], "place": PLACES[f["place"]]["name"], "also": [PLACES[a]["name"] for a in PLACES if a in also_true(f["id"])],
                           "status": status(f["id"]), "state": label, "due": p["due"], "right": p["right"], "misses": p["wrong"], "helped": p["helped"],
                           "history": history.get(f["id"], [])[-20:], "tip": TIPS[f["topic"]] if label == "Stuck" else None,
                           "old": date.fromisoformat(f["recheck"]) <= self.today() if f.get("recheck") else False})  # fmt: skip

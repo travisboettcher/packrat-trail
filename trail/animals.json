@@ -621,5 +621,633 @@
    "\"By flapping their wings up to 400 times per minute they can reach speeds of 55 miles an hour.\""
   ],
   "ask": "Which country do most Atlantic puffins nest in?"
+ },
+ {
+  "id": "elephant",
+  "name": "Ellie Phantom",
+  "kind": "African elephant",
+  "short": "Elephant",
+  "home": "eastern, central and southern Africa",
+  "cover": "thick, bare skin",
+  "food": "grass, fruit, leaves and bark",
+  "known": "a strong trunk and ears shaped like Africa",
+  "clues": {
+   "cover": [
+    "it has thick, bare skin",
+    "It rubbed against the wall. No fur came off, and the wall cracked."
+   ],
+   "food": [
+    "it asked for leaves and bark",
+    "It ate the salad, the bowl of fruit, and then the tree by the door."
+   ],
+   "known": [
+    "it has a trunk",
+    "It picked up a log with its nose! Its trunk was as strong as a crane."
+   ]
+  },
+  "moves": [
+   "Trunk Lift",
+   "Stone Hide",
+   "Dust Swish"
+  ],
+  "real": [
+   "a trunk strong enough to pick up tree trunks",
+   "skin up to 1 inch thick on some parts of its body",
+   "it eats about 16 hours every day"
+  ],
+  "habitat": "grass",
+  "need": "lots of plants to eat and plenty of room",
+  "room": 30,
+  "sources": [
+   {
+    "name": "San Diego Zoo, African elephant",
+    "url": "https://animals.sandiegozoo.org/animals/elephant",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"African savanna elephants (Loxodonta africana) live in eastern, central, and southern Africa\"",
+   "\"African elephants (both species) have large ears shaped like the continent of Africa\"",
+   "\"An elephant's trunk is so strong it can pick up large tree trunks\"",
+   "\"An elephant's skin can be up to 1 inch (2.54 centimeters) thick on some parts of its body.\"",
+   "\"Elephants eat all types of vegetation, from grass and fruit to leaves, roots and bark\"",
+   "\"They spend an average of 16 hours per day eating!\""
+  ],
+  "ask": "Which continent are an African elephant’s ears shaped like?"
+ },
+ {
+  "id": "giraffe",
+  "name": "Gerry Raff",
+  "kind": "Giraffe",
+  "short": "Giraffe",
+  "home": "the open plains of Africa",
+  "cover": "a coat with patches",
+  "food": "leaves from tall trees",
+  "known": "a 6-foot neck",
+  "clues": {
+   "cover": [
+    "it has a coat with patches",
+    "I saw only a leg go by the window. It had brown patches all over."
+   ],
+   "food": [
+    "it asked for leaves from the treetops",
+    "It ate the leaves off the top of my tree, without a ladder."
+   ],
+   "known": [
+    "it has a 6-foot neck",
+    "It looked in my upstairs window while it was standing in the street!"
+   ]
+  },
+  "moves": [
+   "Long Lick",
+   "Karate Kick",
+   "Tuft Flick"
+  ],
+  "real": [
+   "an 18-inch tongue that reaches around thorns",
+   "a deadly kick to defend itself",
+   "it eats up to 75 pounds of food a day"
+  ],
+  "habitat": "grass",
+  "need": "tall trees to eat from",
+  "room": 20,
+  "sources": [
+   {
+    "name": "San Diego Zoo, Giraffe",
+    "url": "https://animals.sandiegozoo.org/node/66",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"The species have different coat patterns and live in different parts of Africa.\"",
+   "\"A giraffe's 6-foot (1.8-meter) neck weighs about 600 pounds (272 kilograms).\"",
+   "\"They simply use their 18-inch (46-centimeter) tongue and prehensile lips to reach around the thorns.\"",
+   "\"giraffes defend themselves with a deadly kick, karate-style.\"",
+   "\"Giraffes may eat up to 75 pounds (34 kilograms) of food per day.\""
+  ],
+  "ask": "Which continent do wild giraffes live in?"
+ },
+ {
+  "id": "tiger",
+  "name": "Tia Gerr",
+  "kind": "Bengal tiger",
+  "short": "Tiger",
+  "home": "the forests of India and Nepal",
+  "cover": "striped fur",
+  "food": "deer and wild pigs",
+  "known": "dark stripes and strong swimming",
+  "clues": {
+   "cover": [
+    "it has striped fur",
+    "I found orange hair and black hair on the same chair."
+   ],
+   "food": [
+    "it asked for meat",
+    "It asked if we had any deer or wild pig. We do not!"
+   ],
+   "known": [
+    "it has dark stripes and likes to swim",
+    "It had dark stripes, and it jumped in the river and swam away. Most cats hate water!"
+   ]
+  },
+  "moves": [
+   "Stripe Vanish",
+   "River Dash",
+   "Balance Whip"
+  ],
+  "real": [
+   "stripes that help it hide while it waits",
+   "it likes to swim, when most cats stay dry",
+   "a tail 2 to 4 feet long"
+  ],
+  "habitat": "jungle",
+  "need": "trees to hide in and water to swim in",
+  "room": 20,
+  "sources": [
+   {
+    "name": "San Diego Zoo, Tiger",
+    "url": "https://animals.sandiegozoo.org/animals/tiger",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"Bengal tigers live in the forests and wetlands of India, Bangladesh, Bhutan, and Nepal.\"",
+   "\"Dark stripes on a pale background break up a tiger’s outline as it lies in wait for prey to come near.\"",
+   "\"They seek out water to swim while most other cats avoid it.\"",
+   "\"They prefer pigs and deer\"",
+   "\"Tail length: 2.3 to 3.6 feet (.7 to 1.1 meters)\""
+  ],
+  "ask": "Which part of the world do Bengal tigers live in?"
+ },
+ {
+  "id": "kangaroo",
+  "name": "Roo Hopkins",
+  "kind": "Red kangaroo",
+  "short": "Kangaroo",
+  "home": "the dry plains of Australia",
+  "cover": "fur",
+  "food": "grass",
+  "known": "hopping 23 feet at a time and a pouch for its baby",
+  "clues": {
+   "cover": [
+    "it has fur",
+    "It went by so fast that I only felt soft fur."
+   ],
+   "food": [
+    "it asked for grass",
+    "It didn’t want a sandwich. It ate the lawn."
+   ],
+   "known": [
+    "it hops, and has a pouch",
+    "It got away in three giant hops, with a baby looking out of its pouch!"
+   ]
+  },
+  "moves": [
+   "Joey Call",
+   "Mega Hop",
+   "Tail Balance"
+  ],
+  "real": [
+   "a baby, called a joey, grows up in its mother’s pouch",
+   "hops that cover more than 23 feet",
+   "a thick, strong tail that helps it balance"
+  ],
+  "habitat": "brush",
+  "need": "open, dry land with grass",
+  "room": 16,
+  "sources": [
+   {
+    "name": "San Diego Zoo, Kangaroo and wallaby",
+    "url": "https://animals.sandiegozoo.org/animals/kangaroo-and-wallaby",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"Red kangaroos prefer living in open, grassy plains\"",
+   "\"The larger kangaroos can cover over 23 feet (7 meters) per hop when cruising at top speed\"",
+   "\"Inside the pouch, the joey attaches to a nipple and nurses for several months\"",
+   "\"Their tail is long, muscular, and thick at the base, helping the kangaroo or wallaby balance\"",
+   "\"Most kangaroos and wallabies are grazers, clipping grasses with their teeth\""
+  ],
+  "ask": "Which country do red kangaroos live in?"
+ },
+ {
+  "id": "llama",
+  "name": "Lana Llama",
+  "kind": "Llama",
+  "short": "Llama",
+  "home": "the Andes Mountains of South America",
+  "cover": "thick wool",
+  "food": "grass",
+  "known": "carrying loads and spitting when it is upset",
+  "clues": {
+   "cover": [
+    "it has thick wool",
+    "It left a tuft of soft wool on my gate."
+   ],
+   "food": [
+    "it asked for grass",
+    "It chewed grass, swallowed it, then brought it back up and chewed it again."
+   ],
+   "known": [
+    "it carries loads, and spits",
+    "I put one bag too many on its back. It sat down and spat at me!"
+   ]
+  },
+  "moves": [
+   "Spit Shot",
+   "Pack Power",
+   "Stubborn Stomp"
+  ],
+  "real": [
+   "it may spit or hiss when its load is too heavy",
+   "it carries loads of 50 to 75 pounds",
+   "it will refuse to move if you load it too much"
+  ],
+  "habitat": "mountain",
+  "need": "cool mountain air and grass",
+  "room": 8,
+  "sources": [
+   {
+    "name": "National Geographic, Llama",
+    "url": "https://www.nationalgeographic.com/animals/mammals/facts/llama-1",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"These sturdy creatures are domestic animals used by the peoples of the Andes Mountains.\"",
+   "\"their wool is crafted into ropes, rugs, and fabrics.\"",
+   "\"Typically, they are saddled with loads of 50 to 75 pounds.\"",
+   "\"An overloaded llama will simply refuse to move.\"",
+   "\"they may spit, hiss, or even kick at their owners until their burden is lessened.\"",
+   "\"Llamas graze on grass and, like cows, regurgitate their food and chew it as cud.\""
+  ],
+  "ask": "Which mountains do llamas come from?"
+ },
+ {
+  "id": "toucan",
+  "name": "Tulio Toucan",
+  "kind": "Toucan",
+  "short": "Toucan",
+  "home": "the rainforests of Central and South America",
+  "cover": "shiny black feathers",
+  "food": "fruit",
+  "known": "a huge, bright bill",
+  "clues": {
+   "cover": [
+    "it has shiny black feathers",
+    "A shiny black feather floated down from the roof."
+   ],
+   "food": [
+    "it asked for fruit",
+    "It came at sunrise and ate all of my fruit."
+   ],
+   "known": [
+    "it has a huge, bright bill",
+    "Its bill was so big and bright that I saw it before I saw the bird!"
+   ]
+  },
+  "moves": [
+   "Giant Bill",
+   "Canopy Glide",
+   "Tail Flip"
+  ],
+  "real": [
+   "a huge bill made of the same stuff as your fingernails",
+   "it lives high up in the rainforest treetops",
+   "it flips its tail over its head to sleep"
+  ],
+  "habitat": "jungle",
+  "need": "tall trees with fruit",
+  "room": 6,
+  "sources": [
+   {
+    "name": "San Diego Zoo, Toucan",
+    "url": "https://animals.sandiegozoo.org/animals/toucan",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"Toucans spend their lives high in the rainforest canopies of Central and South America\"",
+   "\"It is made of keratin, the same thing our hair and fingernails are made of.\"",
+   "\"They are primarily frugivores\"",
+   "\"Both toucans and woodpeckers tend to be mostly shiny black\"",
+   "\"It then flips its tail straight up and over its head.\""
+  ],
+  "ask": "What kind of forest do toucans live in?"
+ },
+ {
+  "id": "tortoise",
+  "name": "Shelly Slowpace",
+  "kind": "Galápagos tortoise",
+  "short": "Tortoise",
+  "home": "the Galápagos Islands",
+  "cover": "a hard shell",
+  "food": "cactus",
+  "known": "weighing more than 500 pounds and going a year without food",
+  "clues": {
+   "cover": [
+    "it has a hard shell",
+    "It bumped into my cart. It sounded like a big, hard shell."
+   ],
+   "food": [
+    "it asked for cactus",
+    "It ate my prickly cactus, thorns and all!"
+   ],
+   "known": [
+    "it weighs 500 pounds and can go a year without food",
+    "It said it hadn’t eaten since last year! Then it sat on my scale: 500 pounds."
+   ]
+  },
+  "moves": [
+   "Slow Stare",
+   "Shell Fort",
+   "Long Wait"
+  ],
+  "real": [
+   "it eats prickly pear cactus",
+   "a massive shell that is not solid inside",
+   "it can go a year without food or water"
+  ],
+  "habitat": "brush",
+  "need": "cactus to eat and warm, dry ground",
+  "room": 8,
+  "sources": [
+   {
+    "name": "San Diego Zoo, Galápagos tortoise",
+    "url": "https://animals.sandiegozoo.org/animals/galapagos-tortoise",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"each of the 13 larger islands in the Galápagos Islands had a slightly different form of giant tortoise.\"",
+   "\"Males can weigh more than 500 pounds (227 kilograms)\"",
+   "\"Although they are massive individuals, their shells are not solid.\"",
+   "\"A Galápagos tortoise can go without eating or drinking for up to a year\"",
+   "\"Galápagos tortoises are herbivores that eat prickly pear cactus (a favorite) and cactus fruits\""
+  ],
+  "ask": "Which islands are home to the biggest tortoises?"
+ },
+ {
+  "id": "komodo",
+  "name": "Ko Modo",
+  "kind": "Komodo dragon",
+  "short": "Komodo",
+  "home": "a few islands in Indonesia",
+  "cover": "rough, scaly skin",
+  "food": "deer, wild pigs and water buffalo",
+  "known": "a long, yellow, forked tongue",
+  "clues": {
+   "cover": [
+    "it has rough, scaly skin",
+    "It brushed past me. Its skin was rough, like armor."
+   ],
+   "food": [
+    "it asked for meat",
+    "It asked for a whole water buffalo. I gave it directions to the next town."
+   ],
+   "known": [
+    "it has a yellow, forked tongue",
+    "It stuck out a long, yellow tongue, and the tongue had two tips!"
+   ]
+  },
+  "moves": [
+   "Fork Flick",
+   "Bone Armor",
+   "Tail Sweep"
+  ],
+  "real": [
+   "a long, forked, yellow tongue",
+   "tough skin with tiny bones inside it, like armor",
+   "a large, strong tail"
+  ],
+  "habitat": "jungle",
+  "need": "warm land and room to hunt",
+  "room": 15,
+  "sources": [
+   {
+    "name": "San Diego Zoo, Komodo dragon",
+    "url": "https://animals.sandiegozoo.org/animals/komodo-dragon",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"confined to less than 350 square miles (900 sq km) across six islands clustered together in Indonesia.\"",
+   "\"rough, durable skin reinforced with osteoderms\""
+  ],
+  "ask": "Which country do Komodo dragons live in?"
+ },
+ {
+  "id": "kiwi",
+  "name": "Kiri Kiwi",
+  "kind": "Kiwi",
+  "short": "Kiwi",
+  "home": "New Zealand",
+  "cover": "feathers that look like hair",
+  "food": "worms",
+  "known": "a nose at the tip of its bill and wings too small to fly",
+  "clues": {
+   "cover": [
+    "it has feathers that look like hair",
+    "I thought it was fur, but it was a feather as thin as hair."
+   ],
+   "food": [
+    "it asked for worms",
+    "It poked around in my garden all night, eating worms."
+   ],
+   "known": [
+    "its nose is at the tip of its bill",
+    "It sniffed the ground with the very tip of its bill! Birds don’t do that."
+   ]
+  },
+  "moves": [
+   "Sniff Bill",
+   "Fuzzy Puff",
+   "Night Sprint"
+  ],
+  "real": [
+   "the only bird with nostrils at the tip of its bill",
+   "loose feathers that look like hair",
+   "no tail at all, but very strong legs"
+  ],
+  "habitat": "mountain",
+  "need": "soft ground with worms, and quiet nights",
+  "room": 4,
+  "sources": [
+   {
+    "name": "San Diego Zoo, Kiwi",
+    "url": "https://animals.sandiegozoo.org/animals/kiwi",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"the kiwi is a small, flightless, and nearly wingless bird found only in New Zealand.\"",
+   "\"The kiwi is the only bird in the world that has nostrils at the tip of its bill.\"",
+   "\"Its feathers are long, loose, and hair-like\"",
+   "\"The kiwi has no tail but does have very strong, muscular legs\"",
+   "\"a nightly routine of gorging on worms and other invertebrates.\"",
+   "\"Its wings are only about 1 inch (3 centimeters) long and are useless\""
+  ],
+  "ask": "Which country do wild kiwis live in?"
+ },
+ {
+  "id": "polarbear",
+  "name": "Paula Bear",
+  "kind": "Polar bear",
+  "short": "Polar bear",
+  "home": "the Arctic",
+  "cover": "thick fur",
+  "food": "seals",
+  "known": "smelling a seal from 20 miles away",
+  "clues": {
+   "cover": [
+    "it has thick fur",
+    "It wore no coat in the snow. Its fur was thick enough."
+   ],
+   "food": [
+    "it asked for seal",
+    "It looked at my fish and asked if I had any seal."
+   ],
+   "known": [
+    "it can smell food 20 miles away",
+    "It smelled my lunch from 20 miles away. It told me what was in it!"
+   ]
+  },
+  "moves": [
+   "Super Sniff",
+   "Ice Grip",
+   "Endless Swim"
+  ],
+  "real": [
+   "a nose that can smell a seal 20 miles away",
+   "bumpy paws that grip the ice",
+   "it can swim more than 60 miles without a rest"
+  ],
+  "habitat": "ice",
+  "need": "ice, and deep, cold water",
+  "room": 24,
+  "sources": [
+   {
+    "name": "San Diego Zoo, Polar bear",
+    "url": "https://animals.sandiegozoo.org/animals/polar-bear",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"Polar bears live throughout the Arctic\"",
+   "\"protects a dense, thick undercoat of fur.\"",
+   "\"Small bumps on the pads of their large, wide paws may add traction and help them walk on slippery ice.\"",
+   "\"They have been known to swim more than 60 miles (about 100 kilometers) without rest\"",
+   "\"A polar bear's nose is so powerful it can smell a seal on the ice 20 miles (32 kilometers) away\"",
+   "\"Ringed seals are a polar bear's main prey\""
+  ],
+  "ask": "Which end of the Earth do polar bears live near?"
+ },
+ {
+  "id": "snowleopard",
+  "name": "Leo Snowden",
+  "kind": "Snow leopard",
+  "short": "Snow leopard",
+  "home": "the high mountains of Central Asia",
+  "cover": "thick, spotted fur",
+  "food": "wild sheep and goats",
+  "known": "jumping six times its own length",
+  "clues": {
+   "cover": [
+    "it has thick, spotted fur",
+    "I saw gray fur with dark spots, in the snow. Then it was gone."
+   ],
+   "food": [
+    "it asked for wild sheep",
+    "It asked if the sheep on the hill were anyone’s."
+   ],
+   "known": [
+    "it can jump six times its own length",
+    "It jumped across the whole street in one leap!"
+   ]
+  },
+  "moves": [
+   "Silent Growl",
+   "Six-Length Leap",
+   "Snow Balance"
+  ],
+  "real": [
+   "it can’t roar like other big cats",
+   "it can jump six times the length of its body",
+   "a long, thick tail that helps it balance"
+  ],
+  "habitat": "mountain",
+  "need": "cold, rocky mountains to climb",
+  "room": 16,
+  "sources": [
+   {
+    "name": "San Diego Zoo, Snow leopard",
+    "url": "https://animals.sandiegozoo.org/animals/snow-leopard",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"as they live high in the mountains of Central Asia\"",
+   "\"Snow leopards can jump and pounce on prey as far as six times their body length.\"",
+   "\"The snow leopard's incredibly long, thick, and beautiful tail also helps with balance\"",
+   "\"but they do not roar\"",
+   "\"Blue sheep and ibex are their main food\"",
+   "\"Snow leopards have dense fur not found on cats in warmer climates.\""
+  ],
+  "ask": "Which continent do snow leopards live in?"
+ },
+ {
+  "id": "camel",
+  "name": "Cam Humphrey",
+  "kind": "Bactrian camel",
+  "short": "Camel",
+  "home": "the Gobi Desert in Asia",
+  "cover": "a shaggy coat",
+  "food": "dry desert plants",
+  "known": "two humps full of fat",
+  "clues": {
+   "cover": [
+    "it has a shaggy coat",
+    "It left long, shaggy hair all over my rug."
+   ],
+   "food": [
+    "it asked for dry desert plants",
+    "It ate the dry weeds that no other animal wants."
+   ],
+   "known": [
+    "it has two humps",
+    "It had two humps on its back, and I was allowed to sit in the middle!"
+   ]
+  },
+  "moves": [
+   "Sand Shield",
+   "Hump Reserve",
+   "Curl Bow"
+  ],
+  "real": [
+   "it closes its nose to keep out the sand",
+   "two humps that store fat, not water",
+   "it curls its tail over its back to say \"you win\""
+  ],
+  "habitat": "desert",
+  "need": "dry land with room to walk",
+  "room": 16,
+  "sources": [
+   {
+    "name": "San Diego Zoo, Camel",
+    "url": "https://animals.sandiegozoo.org/animals/camel",
+    "checked": "2026-12-31"
+   }
+  ],
+  "quotes": [
+   "\"Bactrian camels, native to the Gobi Desert in China and the Bactrian steppes of Mongolia\"",
+   "\"They store fat, not water.\"",
+   "\"The dromedary camel has one hump and the Bactrian camel has two.\"",
+   "\"And camels can close their nostrils to keep sand out of their nose, too!\"",
+   "\"the tail curled over the back is a sign of submission.\"",
+   "\"grow a shaggy coat in the winter for protection from the freezing cold\"",
+   "\"thorns, dry vegetation and salty plants\""
+  ],
+  "ask": "Which desert do camels with two humps come from?"
  }
 ]

@@ -5,8 +5,8 @@
   "city": "Cairo",
   "x": 58.5,
   "y": 33.7,
-  "lx": 56.5,
-  "ly": 27,
+  "lx": 58,
+  "ly": 41,
   "art": "pyramids beside the desert",
   "spots": [
    {
@@ -245,8 +245,8 @@
   "city": "Cusco",
   "x": 29.2,
   "y": 55.6,
-  "lx": 23,
-  "ly": 62,
+  "lx": 22,
+  "ly": 63,
   "art": "stone walls high in green mountains",
   "spots": [
    {
@@ -317,8 +317,8 @@
   "city": "Beijing",
   "x": 78.9,
   "y": 29.0,
-  "lx": 80,
-  "ly": 19,
+  "lx": 84,
+  "ly": 39,
   "art": "a long stone wall over green hills",
   "spots": [
    {
@@ -341,8 +341,8 @@
   "city": "Madison",
   "x": 25.0,
   "y": 23.3,
-  "lx": 32,
-  "ly": 29,
+  "lx": 13,
+  "ly": 27,
   "art": "a red barn and cows beside a lake",
   "spots": [
    {
@@ -356,6 +356,284 @@
    {
     "place": "Lake pier",
     "who": "Fisher"
+   }
+  ]
+ },
+ {
+  "id": "france",
+  "name": "France",
+  "city": "Paris",
+  "x": 50.7,
+  "y": 20.8,
+  "lx": 44,
+  "ly": 28,
+  "art": "an iron tower beside a river",
+  "spots": [
+   {
+    "place": "Bakery",
+    "who": "Baker"
+   },
+   {
+    "place": "River bridge",
+    "who": "Painter"
+   },
+   {
+    "place": "Train station",
+    "who": "Conductor"
+   }
+  ]
+ },
+ {
+  "id": "italy",
+  "name": "Italy",
+  "city": "Rome",
+  "x": 53.5,
+  "y": 24.9,
+  "lx": 49.5,
+  "ly": 35,
+  "art": "an old round stadium",
+  "spots": [
+   {
+    "place": "Pizza kitchen",
+    "who": "Cook"
+   },
+   {
+    "place": "Stone fountain",
+    "who": "Tour guide"
+   },
+   {
+    "place": "Scooter shop",
+    "who": "Mechanic"
+   }
+  ],
+  "fits": [
+   "india-peninsula"
+  ]
+ },
+ {
+  "id": "greece",
+  "name": "Greece",
+  "city": "Athens",
+  "x": 56.6,
+  "y": 27.2,
+  "lx": 63,
+  "ly": 22,
+  "art": "white houses above the sea",
+  "spots": [
+   {
+    "place": "Olive grove",
+    "who": "Farmer"
+   },
+   {
+    "place": "Ferry dock",
+    "who": "Sailor"
+   },
+   {
+    "place": "Marble steps",
+    "who": "Museum guard"
+   }
+  ],
+  "fits": [
+   "india-peninsula",
+   "iceland-parliament"
+  ]
+ },
+ {
+  "id": "norway",
+  "name": "Norway",
+  "city": "Bergen",
+  "x": 51.5,
+  "y": 13.9,
+  "lx": 57,
+  "ly": 7,
+  "art": "red houses beside a fjord",
+  "spots": [
+   {
+    "place": "Fish market",
+    "who": "Fisher"
+   },
+   {
+    "place": "Ferry landing",
+    "who": "Captain"
+   },
+   {
+    "place": "Mountain railway",
+    "who": "Ticket taker"
+   }
+  ],
+  "fits": [
+   "india-peninsula",
+   "iceland-puffin"
+  ]
+ },
+ {
+  "id": "southafrica",
+  "name": "South Africa",
+  "city": "Cape Town",
+  "x": 55.1,
+  "y": 69.7,
+  "lx": 51,
+  "ly": 79,
+  "art": "a flat mountain above a beach",
+  "spots": [
+   {
+    "place": "Penguin beach",
+    "who": "Ranger"
+   },
+   {
+    "place": "Harbor",
+    "who": "Dock worker"
+   },
+   {
+    "place": "Cable car",
+    "who": "Driver"
+   }
+  ],
+  "fits": [
+   "australia-winter",
+   "madagascar-baobab",
+   "india-peninsula"
+  ]
+ },
+ {
+  "id": "indonesia",
+  "name": "Indonesia",
+  "city": "Jakarta",
+  "x": 79.7,
+  "y": 53.3,
+  "lx": 78,
+  "ly": 62,
+  "art": "islands and a smoking volcano",
+  "spots": [
+   {
+    "place": "Floating market",
+    "who": "Fruit seller"
+   },
+   {
+    "place": "Boat yard",
+    "who": "Boat builder"
+   },
+   {
+    "place": "Drum workshop",
+    "who": "Musician"
+   }
+  ],
+  "fits": [
+   "japan-islands",
+   "kenya-equator",
+   "iceland-volcanoes",
+   "australia-winter"
+  ]
+ },
+ {
+  "id": "newzealand",
+  "name": "New Zealand",
+  "city": "Wellington",
+  "x": 98.6,
+  "y": 74.1,
+  "lx": 94,
+  "ly": 83,
+  "art": "green hills, sheep and a snowy mountain",
+  "spots": [
+   {
+    "place": "Sheep farm",
+    "who": "Shepherd"
+   },
+   {
+    "place": "Lookout hill",
+    "who": "Hiker"
+   },
+   {
+    "place": "Carving shed",
+    "who": "Wood carver"
+   }
+  ],
+  "fits": [
+   "australia-winter",
+   "madagascar-wild",
+   "iceland-volcanoes"
+  ]
+ },
+ {
+  "id": "ecuador",
+  "name": "Ecuador",
+  "city": "Quito",
+  "x": 28.2,
+  "y": 49.8,
+  "lx": 20,
+  "ly": 53,
+  "art": "a market under a snowy volcano",
+  "spots": [
+   {
+    "place": "Banana stand",
+    "who": "Farmer"
+   },
+   {
+    "place": "Equator line",
+    "who": "Park guide"
+   },
+   {
+    "place": "Hat shop",
+    "who": "Weaver"
+   }
+  ],
+  "fits": [
+   "brazil-amazon",
+   "brazil-anteater",
+   "australia-winter",
+   "kenya-equator",
+   "peru-llama",
+   "peru-andes"
+  ]
+ },
+ {
+  "id": "mongolia",
+  "name": "Mongolia",
+  "city": "Ulaanbaatar",
+  "x": 79.7,
+  "y": 21.3,
+  "lx": 80,
+  "ly": 13,
+  "art": "round tents on the grassland",
+  "spots": [
+   {
+    "place": "Round tent",
+    "who": "Herder"
+   },
+   {
+    "place": "Horse track",
+    "who": "Rider"
+   },
+   {
+    "place": "Dinosaur museum",
+    "who": "Scientist"
+   }
+  ],
+  "fits": [
+   "china-wall"
+  ]
+ },
+ {
+  "id": "washington",
+  "name": "Washington, D.C.",
+  "city": "Capitol Hill",
+  "x": 28.6,
+  "y": 26.7,
+  "lx": 38,
+  "ly": 34,
+  "art": "a white building with a great dome",
+  "spots": [
+   {
+    "place": "Museum steps",
+    "who": "Guide"
+   },
+   {
+    "place": "Cherry trees",
+    "who": "Gardener"
+   },
+   {
+    "place": "Subway station",
+    "who": "Newspaper seller"
    }
   ]
  }

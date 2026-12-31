@@ -1118,5 +1118,1106 @@
   },
   "also": [],
   "animal": "badger"
+ },
+ {
+  "id": "france-eiffel",
+  "place": "france",
+  "topic": "People and history",
+  "std": "History, which these standards cover in grades 3-5",
+  "fact": "The Eiffel Tower is in Paris, France.",
+  "short": "The Eiffel Tower",
+  "clues": [
+   "They bought a tiny model of the Eiffel Tower and said they were off to climb the real one.",
+   "They want to ride to the top of a giant iron tower in the city of Paris.",
+   "They drew a tall, pointed tower and wrote \"Paris\" under it."
+  ],
+  "help": "The Eiffel Tower stands in the city of Paris, in Western Europe.",
+  "wrong": "Your clue was about the Eiffel Tower. It is in a different country.",
+  "source": {
+   "name": "National Geographic Kids, France",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/france",
+   "quote": "\"The Eiffel Tower is one of Paris’s most famous attractions.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "france-liberty",
+  "place": "france",
+  "topic": "People and history",
+  "std": "History, which these standards cover in grades 3-5",
+  "fact": "The Statue of Liberty was a gift from the people of France.",
+  "short": "Its people gave the Statue of Liberty as a gift",
+  "clues": [
+   "They are going to the country that gave the United States the Statue of Liberty.",
+   "They want to thank the people who sent a giant copper statue across the ocean to New York as a gift.",
+   "They asked where the Statue of Liberty came from before it stood in New York. That is where they are going."
+  ],
+  "help": "The Statue of Liberty came to New York by ship, from a country across the Atlantic Ocean in Western Europe.",
+  "wrong": "Your clue was about the country that gave the Statue of Liberty. This is not the one.",
+  "source": {
+   "name": "National Park Service, The French Connection",
+   "url": "https://nps.gov/stli/learn/historyculture/the-french-connection.htm",
+   "quote": "\"The Statue of Liberty was a gift from the French people\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "france-largest",
+  "place": "france",
+  "topic": "Countries and continents",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "France is the largest country in Western Europe.",
+  "short": "The largest country in Western Europe",
+  "clues": [
+   "They said they are off to the largest country in Western Europe.",
+   "They measured the countries of Western Europe on a map, and picked the biggest one.",
+   "They want lots of room to hide, but they want to stay in Western Europe. So they chose its largest country."
+  ],
+  "help": "Western Europe is the side of Europe that touches the Atlantic Ocean. Look south of the island of Great Britain.",
+  "wrong": "Your clue was about the largest country in Western Europe. This is not it.",
+  "source": {
+   "name": "National Geographic Kids, France",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/france",
+   "quote": "\"France, the largest country in Western Europe, has long been a gateway\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "italy-boot",
+  "place": "italy",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Italy is a peninsula shaped like a boot.",
+  "short": "A peninsula shaped like a boot",
+  "clues": [
+   "They pointed at a country on the map that looks just like a tall boot.",
+   "They said the land there sticks out into the sea in the shape of a boot.",
+   "They laughed that the country they are going to could kick a ball, because it is shaped like a boot."
+  ],
+  "help": "A peninsula is land with water on almost every side. This one sticks out of southern Europe into the Mediterranean Sea.",
+  "wrong": "Your clue was about a country shaped like a boot. This one has a different shape.",
+  "source": {
+   "name": "National Geographic Kids, Italy",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/italy",
+   "quote": "\"Italy is a boot-shaped peninsula that juts out of southern Europe into the Adriatic Sea\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "italy-colosseum",
+  "place": "italy",
+  "topic": "People and history",
+  "std": "History, which these standards cover in grades 3-5",
+  "fact": "The Colosseum in Rome, Italy, is almost 2,000 years old. More than 50,000 people could sit inside.",
+  "short": "The Colosseum in Rome",
+  "clues": [
+   "They are off to Rome to see a round stone stadium that is almost 2,000 years old.",
+   "They had a ticket for the Colosseum, where crowds of 50,000 people once cheered.",
+   "They want to stand in the Colosseum and shout, to hear if it echoes."
+  ],
+  "help": "Rome is a very old city in southern Europe, on land that sticks out into the Mediterranean Sea.",
+  "wrong": "Your clue was about the Colosseum in Rome. Rome is not in this country.",
+  "source": {
+   "name": "National Geographic Kids, Italy",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/italy",
+   "quote": "\"Built from 70 to 80 A.D., the Roman Colosseum could hold between 50,000 and 80,000 people\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "italy-alps",
+  "place": "italy",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "The Alps are high mountains that cross the top of Italy.",
+  "short": "The Alps cross the top of it",
+  "clues": [
+   "They packed skis for the Alps, the mountains along the top of the country they are going to.",
+   "They said tall mountains called the Alps stand like a wall across the north of that country.",
+   "They want to see long, thin lakes in the Alps, at the northern edge of a country in southern Europe."
+  ],
+  "help": "The Alps are the highest mountains in the middle of Europe. This country starts at the Alps and runs south into the sea.",
+  "wrong": "Your clue was about the Alps. They are not in this country.",
+  "source": {
+   "name": "National Geographic Kids, Italy",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/italy",
+   "quote": "\"The Alps cut across the top of the country and are streaked with long, thin glacial lakes.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "france"
+  ]
+ },
+ {
+  "id": "greece-olympics",
+  "place": "greece",
+  "topic": "People and history",
+  "std": "History, which these standards cover in grades 3-5",
+  "fact": "The first Olympic Games were held in Greece, in the city of Olympia.",
+  "short": "Home of the very first Olympic Games",
+  "clues": [
+   "They put on running shoes and said they were off to where the Olympic Games began.",
+   "They want to race where the first Olympic athletes raced, long ago, in a city called Olympia.",
+   "They asked who held the very first Olympic Games, to honor a god named Zeus. That is where they are going."
+  ],
+  "help": "Olympia is an old city in southern Europe, near the eastern end of the Mediterranean Sea.",
+  "wrong": "Your clue was about where the Olympic Games began. It was not here.",
+  "source": {
+   "name": "National Geographic Kids, Greece",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/greece",
+   "quote": "\"The first Olympic Games were held in the southern city of Olympia\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "greece-democracy",
+  "place": "greece",
+  "topic": "People and history",
+  "std": "Political science, which these standards also cover",
+  "fact": "More than 2,500 years ago, people in Greece started a way of ruling called democracy, which means rule by the people.",
+  "short": "Where the idea of democracy began",
+  "clues": [
+   "They are off to see where people first tried democracy, more than 2,500 years ago.",
+   "They said the idea of letting the people rule, called democracy, started in the country they are going to.",
+   "They voted on where to go next. Then they picked the place where the word \"democracy\" comes from."
+  ],
+  "help": "Democracy began in the ancient city of Athens, in southern Europe.",
+  "wrong": "Your clue was about where democracy began. It was not here.",
+  "source": {
+   "name": "National Geographic Kids, Greece",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/greece",
+   "quote": "\"the people instituted a new system of rule by the people called democracy.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "greece-islands",
+  "place": "greece",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Greece has thousands of islands, spread over three seas.",
+  "short": "Thousands of islands in three seas",
+  "clues": [
+   "They need a boat, because the country they are going to has thousands of islands in three different seas.",
+   "They said they could hide on a new island every day for years, near the Mediterranean Sea.",
+   "They could not decide which island to visit. There are thousands, dotted over three seas around one country in southern Europe."
+  ],
+  "help": "Look in the southeast of Europe, where the sea is full of small islands.",
+  "wrong": "Your clue was about thousands of islands in three seas. That is a different country.",
+  "source": {
+   "name": "National Geographic Kids, Greece",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/greece",
+   "quote": "\"Greece is well known for the thousands of islands dotting the three seas that surround the country.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "indonesia",
+   "norway",
+   "canada",
+   "japan"
+  ]
+ },
+ {
+  "id": "greece-olives",
+  "place": "greece",
+  "topic": "Farms, goods and trade",
+  "std": "Econ4.e: how regions specialize (suggested for grade 3)",
+  "fact": "Farmers have grown olive trees in Greece for more than 6,000 years.",
+  "short": "Olive trees grown for over 6,000 years",
+  "clues": [
+   "They had a jar of olives, from a country where farmers have grown them for more than 6,000 years.",
+   "They want to nap under an olive tree in a warm country by the sea, where olives have grown for thousands of years.",
+   "They bought olive oil and asked to meet the farmers who have grown olive trees longer than almost anyone."
+  ],
+  "help": "Olive trees like hot, dry summers. They grow well in the countries around the Mediterranean Sea.",
+  "wrong": "Your clue was about growing olives for 6,000 years. This country is not known for that.",
+  "source": {
+   "name": "National Geographic Kids, Greece",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/greece",
+   "quote": "\"Olive trees have been cultivated in Greece for over 6,000 years.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "italy",
+   "france",
+   "egypt"
+  ]
+ },
+ {
+  "id": "norway-fjords",
+  "place": "norway",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "The coast of Norway is famous for its fjords, where the sea reaches in between steep cliffs.",
+  "short": "Fjords, where the sea runs between steep cliffs",
+  "clues": [
+   "They want to sail up a fjord, where the sea reaches far inland between steep cliffs.",
+   "They asked how to say \"fjord\". It sounds like \"fyord\", and the coast they are going to is famous for them.",
+   "They packed a raincoat for a cold coast, cut up by long, narrow arms of the sea with cliffs on both sides."
+  ],
+  "help": "Look at the northwest edge of Europe, where the coast is long and full of jagged cuts.",
+  "wrong": "Your clue was about fjords. This country is not known for them.",
+  "source": {
+   "name": "National Geographic Kids, Norway",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/norway",
+   "quote": "\"Norway's coastline is famous for its fjords (fyords), which are sea inlets between steep cliffs.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "newzealand",
+   "canada",
+   "iceland"
+  ]
+ },
+ {
+  "id": "norway-aurora",
+  "place": "norway",
+  "topic": "Hemispheres and climate",
+  "std": "None directly. An extra about the wider world",
+  "fact": "You can see the northern lights in the sky over Norway.",
+  "short": "The northern lights glow in its sky",
+  "clues": [
+   "They want to stay up late to see the northern lights dance across the sky.",
+   "They said the night sky glows green and purple in the far north, where they are going.",
+   "They asked for a blanket and a thermos, to watch the aurora borealis. That is another name for the northern lights."
+  ],
+  "help": "The northern lights are best seen close to the North Pole. Look for a country in the far north of Europe.",
+  "wrong": "Your clue was about the northern lights. This country is not far enough north.",
+  "source": {
+   "name": "National Geographic Kids, Norway",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/norway",
+   "quote": "\"The northern lights, or aurora borealis, can be seen in Norway.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "iceland",
+   "canada",
+   "wisconsin"
+  ]
+ },
+ {
+  "id": "norway-polarbear",
+  "place": "norway",
+  "topic": "Animals and homes",
+  "std": "None. An extra for animal fans",
+  "fact": "Wild polar bears live on Svalbard, a group of icy islands that belongs to Norway.",
+  "short": "Wild polar bears on the islands of Svalbard",
+  "clues": [
+   "They are off to Svalbard, a group of icy islands where polar bears live.",
+   "They want to see wild polar bears, on islands that belong to a country in the north of Europe.",
+   "They packed warm boots, and a sign that says \"Watch out for polar bears\"."
+  ],
+  "help": "Svalbard is in the Arctic Ocean, north of Europe. The country it belongs to is the long one on the northwest edge of Europe.",
+  "wrong": "Your clue was about wild polar bears. They do not live here.",
+  "source": {
+   "name": "Norwegian Polar Institute",
+   "url": "https://npolar.no/en/?p=30576",
+   "quote": "\"About 300 of these remained around Svalbard\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "canada"
+  ],
+  "animal": "polarbear"
+ },
+ {
+  "id": "southafrica-capitals",
+  "place": "southafrica",
+  "topic": "Countries and continents",
+  "std": "Political science, which these standards also cover",
+  "fact": "South Africa has three capital cities: Pretoria, Cape Town and Bloemfontein.",
+  "short": "A country with three capital cities",
+  "clues": [
+   "They could not decide which capital city to visit, because the country they are going to has three.",
+   "They wrote down Pretoria, Cape Town and Bloemfontein. All three are capitals of the same country!",
+   "They said most countries have one capital city, but this one has three."
+  ],
+  "help": "Each capital does a different job in running the country. Look at the very bottom of the continent of Africa.",
+  "wrong": "Your clue was about a country with three capital cities. This country does not have three.",
+  "source": {
+   "name": "National Geographic Kids, South Africa",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/south-africa",
+   "quote": "\"CAPITALS: Pretoria (administrative), Cape Town (legislative), Bloemfontein (judicial)\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "southafrica-penguins",
+  "place": "southafrica",
+  "topic": "Animals and homes",
+  "std": "None. An extra for animal fans",
+  "fact": "African penguins live on Boulders Beach, in Cape Town, South Africa.",
+  "short": "Penguins on a sandy beach in Cape Town",
+  "clues": [
+   "They want to see penguins on a sunny beach in Africa, not on the ice.",
+   "They are off to Boulders Beach in Cape Town. Penguins live there!",
+   "They packed sunscreen to go and see penguins, in a warm country where Africa ends."
+  ],
+  "help": "Cape Town is a city at the southern end of Africa, by the sea.",
+  "wrong": "Your clue was about penguins on a beach in Cape Town. That city is in a different country.",
+  "source": {
+   "name": "National Geographic Kids, South Africa",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/south-africa",
+   "quote": "\"Boulders Beach in Cape Town is home to a protected colony of African penguins.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "southafrica-mandela",
+  "place": "southafrica",
+  "topic": "People and history",
+  "std": "History, which these standards cover in grades 3-5",
+  "fact": "Nelson Mandela was elected president of South Africa in 1994.",
+  "short": "Nelson Mandela was its president",
+  "clues": [
+   "They were reading a book about Nelson Mandela, and want to see the country he led as president.",
+   "They are off to the country that chose Nelson Mandela as its president in 1994.",
+   "They want to see where Nelson Mandela lived. He worked for years so that all people there could vote."
+  ],
+  "help": "Nelson Mandela lived in the country at the southern end of Africa.",
+  "wrong": "Your clue was about Nelson Mandela. He was president of a different country.",
+  "source": {
+   "name": "National Geographic Kids, South Africa",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/south-africa",
+   "quote": "\"In 1994, Mandela was elected president of South Africa and served until 1999.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "southafrica-oceans",
+  "place": "southafrica",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "South Africa touches two oceans: the Atlantic and the Indian.",
+  "short": "The Atlantic and Indian oceans both touch it",
+  "clues": [
+   "They want to swim in the Atlantic Ocean and the Indian Ocean in the same country.",
+   "They said two oceans, the Atlantic and the Indian, meet at the tip of the land they are going to.",
+   "They have one swimsuit for the Atlantic Ocean, and one for the Indian Ocean. They will use both!"
+  ],
+  "help": "The Atlantic Ocean is west of Africa, and the Indian Ocean is east of it. Where do they come together?",
+  "wrong": "Your clue was about touching the Atlantic and Indian oceans. This country does not touch both.",
+  "source": {
+   "name": "South African Government, Geography and climate",
+   "url": "https://www.gov.za/geography-climate",
+   "quote": "\"The Atlantic and Indian oceans meet at Cape Point in the continent’s south-western corner.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "indonesia-islands",
+  "place": "indonesia",
+  "topic": "Countries and continents",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Indonesia is a country made of more than 17,000 islands.",
+  "short": "A country of more than 17,000 islands",
+  "clues": [
+   "They are off to one country with more than 17,000 islands. How will we ever find them?",
+   "They said if you visited an island a day there, it would take you more than 46 years.",
+   "They asked for a map of 17,000 islands, in warm water between Asia and Australia."
+  ],
+  "help": "Look for a long curve of islands between Asia and Australia, with the Indian Ocean on one side and the Pacific Ocean on the other.",
+  "wrong": "Your clue was about more than 17,000 islands. This country does not have that many.",
+  "source": {
+   "name": "EBSCO Research Starters, Indonesia",
+   "url": "https://www.ebsco.com/research-starters/geography-and-cartography/indonesia",
+   "quote": "\"refers to the 17,508 islands that make up the Indonesian nation.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "norway",
+   "canada"
+  ]
+ },
+ {
+  "id": "indonesia-equator",
+  "place": "indonesia",
+  "topic": "Hemispheres and climate",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "The equator runs through the islands of Indonesia, so it is warm there all year.",
+  "short": "Warm islands on the equator, all year long",
+  "clues": [
+   "They are off to a chain of islands right on the equator, where it is warm all year.",
+   "They want to sail across the equator from one island to another, without leaving the country.",
+   "They left their coat behind. The islands they are going to sit on the equator, and it is never winter there."
+  ],
+  "help": "The equator is the line around the middle of the Earth. Follow it to the islands between Asia and Australia.",
+  "wrong": "Your clue was about islands on the equator. The equator does not cross islands here.",
+  "source": {
+   "name": "EBSCO Research Starters, Indonesia",
+   "url": "https://www.ebsco.com/research-starters/geography-and-cartography/indonesia",
+   "quote": "\"Straddling the equator, Indonesia maintains a consistent, tropical climate throughout the year.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "ecuador"
+  ]
+ },
+ {
+  "id": "indonesia-komodo",
+  "place": "indonesia",
+  "topic": "Animals and homes",
+  "std": "None. An extra for animal fans",
+  "fact": "Wild Komodo dragons live only on a few islands in Indonesia.",
+  "short": "The only home of wild Komodo dragons",
+  "clues": [
+   "They want to meet a real dragon. The Komodo dragon lives on a few islands in just one country.",
+   "They packed very strong boots, to walk where Komodo dragons live.",
+   "They said the biggest lizard in the world lives on the islands where they are going."
+  ],
+  "help": "Komodo dragons live on six small islands between Asia and Australia.",
+  "wrong": "Your clue was about wild Komodo dragons. They do not live here.",
+  "source": {
+   "name": "San Diego Zoo, Komodo dragon",
+   "url": "https://animals.sandiegozoo.org/animals/komodo-dragon",
+   "quote": "\"confined to less than 350 square miles (900 sq km) across six islands clustered together in Indonesia.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [],
+  "animal": "komodo"
+ },
+ {
+  "id": "newzealand-islands",
+  "place": "newzealand",
+  "topic": "Countries and continents",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "New Zealand has two main islands, the North Island and the South Island.",
+  "short": "Two big islands named North and South",
+  "clues": [
+   "They need a boat to cross from the North Island to the South Island.",
+   "They said the country they are going to is mostly two big islands. One is called North and one is called South.",
+   "They want to sail through Cook Strait, the water between two big islands."
+  ],
+  "help": "Look in the Pacific Ocean, southeast of Australia, for two long islands, one above the other.",
+  "wrong": "Your clue was about a North Island and a South Island. Those are in a different country.",
+  "source": {
+   "name": "National Geographic Kids, New Zealand",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/new-zealand",
+   "quote": "\"New Zealand's two main islands, North and South Islands, are separated by the Cook Strait.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "newzealand-vote",
+  "place": "newzealand",
+  "topic": "People and history",
+  "std": "Political science, which these standards also cover",
+  "fact": "In 1893, New Zealand became the first country to give women the right to vote.",
+  "short": "The first country where women could vote",
+  "clues": [
+   "They are off to the first country in the world where women could vote.",
+   "They want to thank the country that let women vote in 1893, before any other country did.",
+   "They found an old sign from 1893 that said \"Votes for women\". It came from the first country to say yes."
+  ],
+  "help": "It took the United States until 1920. The first country to do it is made of islands southeast of Australia.",
+  "wrong": "Your clue was about the first country where women could vote. It was not this one.",
+  "source": {
+   "name": "National Geographic Kids, New Zealand",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/new-zealand",
+   "quote": "\"In 1893, New Zealand became the first country to give women the right to vote.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "newzealand-maori",
+  "place": "newzealand",
+  "topic": "People and history",
+  "std": "None directly. An extra about the wider world",
+  "fact": "The Maori people came to New Zealand by canoe about 1,000 years ago.",
+  "short": "The Maori people came there by canoe",
+  "clues": [
+   "They want to hear stories from the Maori people, whose families came by canoe about 1,000 years ago.",
+   "They asked how people could cross the huge Pacific Ocean by canoe. The Maori did it, to reach the islands where they are going.",
+   "They learned to say hello in Maori: \"kia ora\". They will need it where they are going."
+  ],
+  "help": "The Maori came from other islands in the Pacific Ocean. They found two big islands southeast of Australia.",
+  "wrong": "Your clue was about the Maori people. Their home is a different country.",
+  "source": {
+   "name": "National Geographic Kids, New Zealand",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/new-zealand",
+   "quote": "\"The Maori people arrived by canoe from islands in Polynesia near Tahiti around 1,000 A.D.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "newzealand-kiwi",
+  "place": "newzealand",
+  "topic": "Animals and homes",
+  "std": "None. An extra for animal fans",
+  "fact": "Wild kiwi birds are found only in New Zealand.",
+  "short": "The only home of wild kiwi birds",
+  "clues": [
+   "They want to find a wild kiwi. Not the fruit, the bird! It lives in only one country.",
+   "They took a flashlight to look for a fuzzy bird that cannot fly and comes out at night.",
+   "They are off to the only country where kiwi birds live in the wild."
+  ],
+  "help": "Kiwi birds live on islands in the Pacific Ocean, southeast of Australia.",
+  "wrong": "Your clue was about wild kiwi birds. They do not live here.",
+  "source": {
+   "name": "San Diego Zoo, Kiwi",
+   "url": "https://animals.sandiegozoo.org/animals/kiwi",
+   "quote": "\"the kiwi is a small, flightless, and nearly wingless bird found only in New Zealand.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [],
+  "animal": "kiwi"
+ },
+ {
+  "id": "ecuador-name",
+  "place": "ecuador",
+  "topic": "Hemispheres and climate",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Ecuador is named after the equator, the line that crosses it.",
+  "short": "Named after the equator",
+  "clues": [
+   "They said the name of the country they are going to comes from the line around the middle of the Earth.",
+   "They want to stand with one foot in each half of the world, in the country named after that line.",
+   "They are off to a country in South America that is named for the equator."
+  ],
+  "help": "Follow the equator to the west side of South America.",
+  "wrong": "Your clue was about a country named after the equator. This one got its name another way.",
+  "source": {
+   "name": "National Geographic Kids, Ecuador",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/ecuador",
+   "quote": "\"Ecuador is named after the Equator, the imaginary line around the Earth that splits the country in two.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "ecuador-tortoise",
+  "place": "ecuador",
+  "topic": "Animals and homes",
+  "std": "None. An extra for animal fans",
+  "fact": "Giant tortoises live on the Galápagos Islands, which belong to Ecuador.",
+  "short": "Giant tortoises on the Galápagos Islands",
+  "clues": [
+   "They are off to the Galápagos Islands, to have a very slow race with a giant tortoise.",
+   "They want to see a tortoise that weighs more than 500 pounds, on islands in the Pacific Ocean.",
+   "They asked which country the Galápagos Islands belong to. That is where they are going."
+  ],
+  "help": "The Galápagos Islands are in the Pacific Ocean, on the equator. They belong to a small country on the west side of South America.",
+  "wrong": "Your clue was about the Galápagos Islands. They belong to a different country.",
+  "source": {
+   "name": "San Diego Zoo, Galápagos tortoise",
+   "url": "https://animals.sandiegozoo.org/animals/galapagos-tortoise",
+   "quote": "\"each of the 13 larger islands in the Galápagos Islands had a slightly different form of giant tortoise.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [],
+  "animal": "tortoise"
+ },
+ {
+  "id": "ecuador-bananas",
+  "place": "ecuador",
+  "topic": "Farms, goods and trade",
+  "std": "Econ4.e: how regions specialize (suggested for grade 3)",
+  "fact": "Many of the world’s bananas are grown on the coast of Ecuador.",
+  "short": "Many of the world’s bananas grow there",
+  "clues": [
+   "They looked at the sticker on a banana, and said they were going where it came from. Many of the world’s bananas grow there.",
+   "They want to walk through banana farms near the Pacific Ocean, in South America.",
+   "They were very hungry. They asked for the place in South America where so many of the world’s bananas grow."
+  ],
+  "help": "Bananas need warm, wet land. Look on the west coast of South America, near the equator.",
+  "wrong": "Your clue was about where many of the world’s bananas grow. It is a different country.",
+  "source": {
+   "name": "National Geographic Kids, Ecuador",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/ecuador",
+   "quote": "\"The Costa, or coastal plain region is where many of the world's bananas are grown.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "brazil",
+   "peru",
+   "india",
+   "china",
+   "indonesia",
+   "mexico"
+  ]
+ },
+ {
+  "id": "mongolia-between",
+  "place": "mongolia",
+  "topic": "Countries and continents",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Mongolia is in Asia, between Russia and China.",
+  "short": "Between Russia and China",
+  "clues": [
+   "They said Russia is north of the country they are going to, and China is south of it.",
+   "They are off to a country in Asia that has only two neighbors, Russia and China.",
+   "They could not find the sea on their map. The country is squeezed between Russia and China."
+  ],
+  "help": "Find China on the map, then go north. If you reach Russia, you have gone too far.",
+  "wrong": "Your clue was about a country between Russia and China. This one is somewhere else.",
+  "source": {
+   "name": "National Geographic Kids, Mongolia",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/mongolia",
+   "quote": "\"Mongolia is located in Asia between Russia to the north and China to the south.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "mongolia-gers",
+  "place": "mongolia",
+  "topic": "People and history",
+  "std": "None directly. An extra about the wider world",
+  "fact": "Many people in Mongolia live in gers, round tents shaped like a dome.",
+  "short": "Round tent homes called gers",
+  "clues": [
+   "They want to sleep in a ger, a round tent that a family can live in all year.",
+   "They drew a round white tent with a door, and said many families there live in one. Some people call it a yurt.",
+   "They asked how to pack up a whole house and move it. With a ger, you can!"
+  ],
+  "help": "Gers are good homes for herders, who move with their animals across the grasslands north of China.",
+  "wrong": "Your clue was about round tent homes called gers. They are from a different country.",
+  "source": {
+   "name": "National Geographic Kids, Mongolia",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/mongolia",
+   "quote": "\"Many Mongolians continue to live in yurts, or gers, which are dome-shaped, tent-like structures.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "mongolia-camel",
+  "place": "mongolia",
+  "topic": "Animals and homes",
+  "std": "None. An extra for animal fans",
+  "fact": "Bactrian camels, which have two humps, come from Mongolia.",
+  "short": "Home of camels with two humps",
+  "clues": [
+   "They want to ride a camel with two humps, not one.",
+   "They said there is a good seat between the two humps of a camel from the cold, dry Gobi.",
+   "They packed a warm coat to see shaggy camels with two humps."
+  ],
+  "help": "Camels with one hump come from hot deserts. Camels with two humps come from colder, dry land in Asia, north of China.",
+  "wrong": "Your clue was about camels with two humps. They do not come from here.",
+  "source": {
+   "name": "National Geographic Kids, Mongolia",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/mongolia",
+   "quote": "\"Bactrian camels are native to Mongolia.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "china"
+  ],
+  "animal": "camel"
+ },
+ {
+  "id": "washington-whitehouse",
+  "place": "washington",
+  "topic": "People and history",
+  "std": "Political science, which these standards also cover",
+  "fact": "The president of the United States lives in the White House, in Washington, D.C. John Adams was the first to live there.",
+  "short": "The White House, where the president lives",
+  "clues": [
+   "They want to wave to the president at the White House.",
+   "They are off to see the house where John Adams moved in, and where every president has lived since.",
+   "They asked the way to a big white house where the leader of the United States lives."
+  ],
+  "help": "The White House is in the capital of the United States, near the Atlantic Ocean.",
+  "wrong": "Your clue was about the White House. It is in a different place.",
+  "source": {
+   "name": "National Geographic Kids, Washington, D.C.",
+   "url": "https://kids.nationalgeographic.com/geography/states/article/washington-dc",
+   "quote": "\"The first president to live in the White House was John Adams.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "washington-congress",
+  "place": "washington",
+  "topic": "People and history",
+  "std": "Political science, which these standards also cover",
+  "fact": "Congress makes laws for the United States in the Capitol building, in Washington, D.C.",
+  "short": "The Capitol, where Congress makes laws",
+  "clues": [
+   "They want to watch Congress at work, making laws for the whole United States.",
+   "They drew a white building with a huge dome, called the Capitol. They are on their way there.",
+   "They have an idea for a new law, so they are off to the building where Congress meets."
+  ],
+  "help": "Congress meets in the capital of the United States. People from all 50 states work there together.",
+  "wrong": "Your clue was about the Capitol, where Congress makes laws. It is not here.",
+  "source": {
+   "name": "National Geographic Kids, Washington, D.C.",
+   "url": "https://kids.nationalgeographic.com/geography/states/article/washington-dc",
+   "quote": "\"The United States Capitol is the seat of the United States Congress, the legislative branch\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "washington-nostate",
+  "place": "washington",
+  "topic": "Countries and continents",
+  "std": "Political science, which these standards also cover",
+  "fact": "Washington, D.C., is not a state and is not in one. It is a district between Maryland and Virginia.",
+  "short": "A capital that is not in any state",
+  "clues": [
+   "They said the capital of the United States is not a state, and it is not in a state either.",
+   "They are off to a district squeezed between the states of Maryland and Virginia.",
+   "They counted all 50 states, but the place they are going is not one of them. It is a district."
+  ],
+  "help": "D.C. stands for District of Columbia. Look between Maryland and Virginia, near the Atlantic Ocean.",
+  "wrong": "Your clue was about a capital that is not in any state. That is a different place.",
+  "source": {
+   "name": "National Geographic Kids, Washington, D.C.",
+   "url": "https://kids.nationalgeographic.com/geography/states/article/washington-dc",
+   "quote": "\"Washington, D.C., isn't a state or a city. It's a federal district that was formed in 1790.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "egypt-suez",
+  "place": "egypt",
+  "topic": "Farms, goods and trade",
+  "std": "Econ4.e: how regions specialize (suggested for grade 3)",
+  "fact": "Ships use the Suez Canal in Egypt to go between the Mediterranean Sea and the Red Sea.",
+  "short": "The Suez Canal joins two seas there",
+  "clues": [
+   "They got on a cargo ship that will take a shortcut through the Suez Canal.",
+   "They want to watch huge ships cross the desert on a canal that people dug between two seas.",
+   "They said a canal there joins the Mediterranean Sea and the Red Sea, so ships don’t have to go all the way around Africa."
+  ],
+  "help": "A canal is a river that people dig. This one is in the northeast corner of Africa.",
+  "wrong": "Your clue was about the Suez Canal. It is in a different country.",
+  "source": {
+   "name": "National Geographic Kids, Egypt",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/egypt",
+   "quote": "\"linked the Mediterranean Sea with the Red Sea.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "brazil-portuguese",
+  "place": "brazil",
+  "topic": "People and history",
+  "std": "None directly. An extra about the wider world",
+  "fact": "People in Brazil speak Portuguese.",
+  "short": "People speak Portuguese there",
+  "clues": [
+   "They were learning to say \"obrigado\". That means \"thank you\" in Portuguese, the language where they are going.",
+   "They said most of South America speaks Spanish, but the country they are going to speaks Portuguese.",
+   "They bought a book called \"Portuguese for Travelers\", and asked which way to South America."
+  ],
+  "help": "Long ago, people from Portugal came to the biggest country in South America, and their language stayed.",
+  "wrong": "Your clue was about a country that speaks Portuguese. People here speak something else.",
+  "source": {
+   "name": "National Geographic Kids, Brazil",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/brazil",
+   "quote": "\"OFFICIAL LANGUAGE: Portuguese.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "australia-uluru",
+  "place": "australia",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Uluru is a huge rock in the middle of Australia. It is a sacred place.",
+  "short": "Uluru, a huge sacred rock in the middle",
+  "clues": [
+   "They want to watch the sun set on Uluru, a huge rock in the middle of a dry land.",
+   "They said the first people of that land call the big rock Uluru, and that it is sacred.",
+   "They are going a long way from any beach, to see a giant red rock called Uluru."
+  ],
+  "help": "Uluru stands in the dry middle of a land that has ocean on every side, south of the equator.",
+  "wrong": "Your clue was about Uluru. That rock is in a different country.",
+  "source": {
+   "name": "National Geographic Kids, Australia",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/australia",
+   "quote": "\"a sacred natural formation at the heart of the country\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "australia-kangaroo",
+  "place": "australia",
+  "topic": "Animals and homes",
+  "std": "None. An extra for animal fans",
+  "fact": "Red kangaroos live in the wild only in Australia.",
+  "short": "The only wild home of red kangaroos",
+  "clues": [
+   "They want to have a jumping contest with a wild red kangaroo.",
+   "They asked for a road map with signs that say \"Watch out for kangaroos\".",
+   "They said babies ride in their mother’s pouch where they are going."
+  ],
+  "help": "Red kangaroos live on dry, grassy plains, in a land with ocean on every side, south of the equator.",
+  "wrong": "Your clue was about wild red kangaroos. They do not live here.",
+  "source": {
+   "name": "National Geographic Kids, Australia",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/australia",
+   "quote": "\"occur here and nowhere else\"",
+   "checked": "2026-12-31"
+  },
+  "also": [],
+  "animal": "kangaroo"
+ },
+ {
+  "id": "japan-earthquakes",
+  "place": "japan",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Japan has more than a thousand earthquakes every year. Most are small.",
+  "short": "More than a thousand earthquakes a year",
+  "clues": [
+   "They practiced hiding under a table. More than a thousand earthquakes shake the islands they are going to every year.",
+   "They said the ground shakes a little almost every day there, on islands off the east side of Asia.",
+   "They want to see tall buildings made to sway in an earthquake, on islands near the edge of Asia."
+  ],
+  "help": "The ground shakes where big pieces of the Earth’s crust meet. That happens under these islands, off the east side of Asia.",
+  "wrong": "Your clue was about a thousand earthquakes a year. This is not that country.",
+  "source": {
+   "name": "National Geographic Kids, Japan",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/japan",
+   "quote": "\"More than a thousand earthquakes hit Japan every year.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "indonesia",
+   "newzealand",
+   "mexico",
+   "peru",
+   "ecuador",
+   "greece",
+   "italy",
+   "iceland",
+   "china"
+  ]
+ },
+ {
+  "id": "kenya-giraffe",
+  "place": "kenya",
+  "topic": "Animals and homes",
+  "std": "None. An extra for animal fans",
+  "fact": "Giraffes live on the grasslands of Kenya.",
+  "short": "Wild giraffes on the grasslands",
+  "clues": [
+   "They want to look a wild giraffe in the eye. They packed a ladder.",
+   "They are off on a safari in Africa, to see giraffes eat from the tops of the trees.",
+   "They said the tallest animals on land walk across the grasslands where they are going."
+  ],
+  "help": "Wild giraffes live only in Africa. This country is on the equator, on the east side.",
+  "wrong": "Your clue was about wild giraffes. They do not live here.",
+  "source": {
+   "name": "National Geographic Kids, Kenya",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/kenya",
+   "quote": "\"Millions of people visit Kenya each year to see its endless savanna and the animals that inhabit it: zebras, giraffes\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "southafrica"
+  ],
+  "animal": "giraffe"
+ },
+ {
+  "id": "mexico-maya",
+  "place": "mexico",
+  "topic": "People and history",
+  "std": "History, which these standards cover in grades 3-5",
+  "fact": "Long ago, the Maya built cities in Mexico.",
+  "short": "The Maya built cities there long ago",
+  "clues": [
+   "They want to climb around old stone cities that the Maya built.",
+   "They are learning how the Maya wrote numbers with dots and lines, before they visit one of the lands where the Maya lived.",
+   "They asked about the Maya, people who built stone pyramids in the jungle. This jungle is in North America."
+  ],
+  "help": "The Maya lived in the warm lands south of the United States. Their families still live there today.",
+  "wrong": "Your clue was about the Maya. Their old cities are not in this country.",
+  "source": {
+   "name": "National Geographic Kids, Mexico",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/mexico",
+   "quote": "\"It was once the home of the Maya civilization\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "canada-lakes",
+  "place": "canada",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "The lakes and rivers of Canada hold about one-fifth of the fresh water on Earth.",
+  "short": "About one-fifth of Earth’s fresh water",
+  "clues": [
+   "They packed a canoe. The lakes and rivers there hold about one-fifth of all the fresh water on Earth.",
+   "They said if you poured Earth’s fresh water into five buckets, one bucket would come from the country they are going to.",
+   "They want to go fishing in a cold, northern country with so many lakes that it holds one-fifth of Earth’s fresh water."
+  ],
+  "help": "Fresh water has no salt in it. Look for a very large country in the north of North America.",
+  "wrong": "Your clue was about one-fifth of Earth’s fresh water. This country does not have that much.",
+  "source": {
+   "name": "National Geographic Kids, Canada",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/canada",
+   "quote": "\"contain about 20 percent of all fresh water on Earth\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
+ },
+ {
+  "id": "india-diwali",
+  "place": "india",
+  "topic": "People and history",
+  "std": "None directly. An extra about the wider world",
+  "fact": "Diwali is a festival of lights in India.",
+  "short": "Diwali, the festival of lights",
+  "clues": [
+   "They bought little oil lamps, to light for the festival of Diwali.",
+   "They are off to a festival of lights called Diwali, with lamps in every window.",
+   "They want to see the streets glow at Diwali, in the country where so many people celebrate it."
+  ],
+  "help": "People light lamps at Diwali to show that light wins over darkness. Look in the south of Asia.",
+  "wrong": "Your clue was about Diwali. It is not a big festival in this country.",
+  "source": {
+   "name": "National Geographic Kids, India",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/india",
+   "quote": "\"Diwali is the Indian festival of lights.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "nepal"
+  ]
+ },
+ {
+  "id": "india-tiger",
+  "place": "india",
+  "topic": "Animals and homes",
+  "std": "None. An extra for animal fans",
+  "fact": "Wild Bengal tigers live in the forests of India.",
+  "short": "Wild Bengal tigers in the forests",
+  "clues": [
+   "They walked on tiptoe. Bengal tigers live in the forests where they are going.",
+   "They want to see a wild Bengal tiger go for a swim.",
+   "They wore stripes, so the Bengal tigers in the forest would think they were one of them."
+  ],
+  "help": "Bengal tigers live in forests and wetlands in the south of Asia.",
+  "wrong": "Your clue was about wild Bengal tigers. They do not live here.",
+  "source": {
+   "name": "San Diego Zoo, Tiger",
+   "url": "https://animals.sandiegozoo.org/animals/tiger",
+   "quote": "\"Bengal tigers live in the forests and wetlands of India, Bangladesh, Bhutan, and Nepal.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "nepal"
+  ],
+  "animal": "tiger"
+ },
+ {
+  "id": "nepal-sherpas",
+  "place": "nepal",
+  "topic": "People and history",
+  "std": "None directly. An extra about the wider world",
+  "fact": "Sherpas live in the mountains of Nepal. Many work as guides for climbers.",
+  "short": "Sherpas, who guide mountain climbers",
+  "clues": [
+   "They hired a Sherpa, to guide them up a very high mountain.",
+   "They want to learn from the Sherpas, people who live high in the mountains and guide climbers.",
+   "They asked who knows the way up the highest mountains in the world. The Sherpas do!"
+  ],
+  "help": "Sherpas live in the Himalayas, the highest mountains in the world, between India and China.",
+  "wrong": "Your clue was about the Sherpas. Their home is a different country.",
+  "source": {
+   "name": "National Geographic Kids, Nepal",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/nepal",
+   "quote": "\"known for their ability to guide tourists in high altitude climbs.\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "china",
+   "india"
+  ]
+ },
+ {
+  "id": "madagascar-vanilla",
+  "place": "madagascar",
+  "topic": "Farms, goods and trade",
+  "std": "Econ4.e: how regions specialize (suggested for grade 3)",
+  "fact": "Farmers in Madagascar grow vanilla, coffee and sugarcane to sell.",
+  "short": "Vanilla, grown on an island near Africa",
+  "clues": [
+   "They smelled vanilla ice cream, and said they were off to where the vanilla grows. It is an island near Africa.",
+   "They want to visit farms that grow vanilla, coffee and sugarcane, on a big island.",
+   "They asked for a boat to a big island in the Indian Ocean, where farmers grow vanilla."
+  ],
+  "help": "Vanilla comes from the pods of a plant. Look for a big island off the east side of Africa.",
+  "wrong": "Your clue was about an island where farmers grow vanilla. It is somewhere else.",
+  "source": {
+   "name": "National Geographic Kids, Madagascar",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/madagascar",
+   "quote": "\"coffee, vanilla, and sugarcane\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "indonesia"
+  ]
+ },
+ {
+  "id": "iceland-heat",
+  "place": "iceland",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "Iceland gets almost all of its electricity and heat from rivers and from hot water under the ground.",
+  "short": "Hot water from under the ground heats the homes",
+  "clues": [
+   "They want a hot bath, in water that the Earth heats up under the ground.",
+   "They said hot water from under the ground keeps the houses warm in the cold country where they are going.",
+   "They asked how a cold island can heat its homes without burning coal. It uses hot water from deep in the ground!"
+  ],
+  "help": "Volcanoes make the ground hot. Look for a cold island in the north of the Atlantic Ocean.",
+  "wrong": "Your clue was about using hot water from the ground. This country is not known for that.",
+  "source": {
+   "name": "National Geographic Kids, Iceland",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/iceland",
+   "quote": "\"almost all of their electricity and heating comes from hydroelectric power and geothermal water reserves\"",
+   "checked": "2026-12-31"
+  },
+  "also": [
+   "newzealand",
+   "norway"
+  ]
+ },
+ {
+  "id": "china-yangtze",
+  "place": "china",
+  "topic": "Rivers, seas and land",
+  "std": "Geog1.c: continents, oceans and features on maps (suggested for grades 4-5)",
+  "fact": "The Yangtze River in China is the third longest river in the world.",
+  "short": "The Yangtze, the third longest river",
+  "clues": [
+   "They got on a boat on the Yangtze River. Only two rivers in the world are longer.",
+   "They want to float down the longest river in Asia, the Yangtze.",
+   "They said the river there is 3,915 miles long. That is farther than from New York to California!"
+  ],
+  "help": "The Yangtze runs from high mountains in Asia all the way east to the Pacific Ocean.",
+  "wrong": "Your clue was about the Yangtze River. It does not run through this country.",
+  "source": {
+   "name": "National Geographic Kids, China",
+   "url": "https://kids.nationalgeographic.com/geography/countries/article/china",
+   "quote": "\"At 3,915 miles (6,300 kilometers) long, the Yangtze is the world's third largest river.\"",
+   "checked": "2026-12-31"
+  },
+  "also": []
  }
 ]
